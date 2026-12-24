@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vertex Distance Calculator (Glasses ↔ Contact Lens) | CalcFisio</title>
+  <meta name="description" content="Convert eyeglass prescriptions to contact lens power (and back) using vertex distance compensation for spherical and spherocylindrical Rx ≥ ±4.00 D.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/vertex-distance">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/distancia-vertice">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/vertex-distance">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/distancia-vertice">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Vertex Distance Calculator (Glasses ↔ Contact Lens) | CalcFisio">
+  <meta property="og:description" content="Convert eyeglass prescriptions to contact lens power (and back) using vertex distance compensation for spherical and spherocylindrical Rx ≥ ±4.00 D.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/vertex-distance">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Vertex Distance Conversion",
+    "url": "https://calcfisio.com/en/calculators/vertex-distance",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Ophthalmology"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="vertex-distance">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categories">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/distancia-vertice.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Vertex distance</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Vertex Distance Conversion</h1>
+      <p class="page-header__lead">Essential for contact lens fitting in prescriptions of ±4.00 D or higher. Compensates both principal meridians independently.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="Vertex distance calculator">
+      <div class="panel">
+        <h2 class="panel__title">Refraction inputs</h2>
+        <div class="oph-tabs" role="group" aria-label="Conversion direction">
+          <button type="button" class="oph-tab" data-vd-dir="spec-to-cl" aria-pressed="true">Glasses → CL (12→0 mm)</button>
+          <button type="button" class="oph-tab" data-vd-dir="cl-to-spec" aria-pressed="false">CL → Glasses (0→12 mm)</button>
+          <button type="button" class="oph-tab" data-vd-dir="custom" aria-pressed="false">Custom</button>
+        </div>
+
+        <div class="calc-form" style="margin-top:0.85rem;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="vd-dold" class="field-label">Original vertex d₁ (mm)</label>
+              <input id="vd-dold" type="text" inputmode="decimal" class="field-input" value="12">
+            </div>
+            <div class="field-group">
+              <label for="vd-dnew" class="field-label">New vertex d₂ (mm)</label>
+              <input id="vd-dnew" type="text" inputmode="decimal" class="field-input" value="0">
+            </div>
+          </div>
+
+          <div class="oph-three-col">
+            <div class="field-group">
+              <label for="vd-sph" class="field-label">Sphere (D)</label>
+              <input id="vd-sph" type="text" inputmode="decimal" class="field-input" value="-8.00">
+            </div>
+            <div class="field-group">
+              <label for="vd-cyl" class="field-label">Cylinder (opt.)</label>
+              <input id="vd-cyl" type="text" inputmode="decimal" class="field-input" value="-2.00">
+            </div>
+            <div class="field-group">
+              <label for="vd-axis" class="field-label">Axis (°)</label>
+              <input id="vd-axis" type="text" inputmode="numeric" class="field-input" value="180">
+            </div>
+          </div>
+          <p id="vd-error" class="field-message field-message--error" role="alert" hidden></p>
+
+          <div class="presets">
+            <span class="presets__label">Examples:</span>
+            <button type="button" class="preset-btn" data-vd-preset="-6.50,0,180">−6.50 sph</button>
+            <button type="button" class="preset-btn" data-vd-preset="-9.00,-2.00,180">−9.00 −2.00 × 180</button>
+            <button type="button" class="preset-btn" data-vd-preset="6.00,0,180">+6.00 sph</button>
+            <button type="button" class="preset-btn" data-vd-preset="12.00,0,180">+12.00 sph</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head"><span class="result-card__label">Exact compensated power</span></div>
+            <div id="vd-out-exact" class="oph-rx-display">—</div>
+          </div>
+
+          <div class="oph-metrics-grid">
+            <div class="oph-metric"><span class="oph-metric__label">Commercial step (0.25 D)</span><span id="vd-out-rounded" class="oph-metric__val" style="font-size:0.98rem;">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Sphere delta</span><span id="vd-out-diff" class="oph-metric__val">—</span></div>
+          </div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Meridian formula · F₂ = F₁ / (1 − d × F₁)</div>
+            <div id="vd-formula" class="formula-box__calc">—</div>
+          </div>
+
+          <p id="vd-note" class="clinical-note"></p>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copy result</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>Why does vertex distance matter?</h2>
+        <p>Spectacles sit roughly 12 mm from the cornea, while contact lenses rest directly on the corneal surface (<code>d = 0 mm</code>). For powers ≥ ±4.00 D, shifting the lens changes its effective focal power:</p>
+        <ul class="oph-steps-compact">
+          <li><strong>High myopia (−):</strong> contact lenses require <em>less</em> minus power (e.g., −10.00 D glasses ≈ −8.93 D CL).</li>
+          <li><strong>High hyperopia (+):</strong> contact lenses require <em>more</em> plus power (e.g., +10.00 D glasses ≈ +11.36 D CL).</li>
+          <li><strong>Astigmatism:</strong> convert each principal meridian separately (<code>Sphere</code> and <code>Sphere + Cylinder</code>), then reconstruct the cylinder.</li>
+        </ul>
+      </section>
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Theoretical optical conversion only. Always confirm final contact lens power with clinical over-refraction.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational physiology and ophthalmology calculators. They do not replace clinical judgment or a licensed eye exam.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-optics.js" defer></script>
+</body>
+</html>

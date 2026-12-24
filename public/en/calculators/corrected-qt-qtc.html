@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corrected QT (QTc) Calculator — Bazett, Fridericia, Framingham &amp; Hodges | CalcFisio</title>
+  <meta name="description" content="Compute QTc from heart rate or RR interval comparing Bazett, Fridericia, Framingham, and Hodges with automatic extreme-rate guidance.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/corrected-qt-qtc">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/intervalo-qtc">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/corrected-qt-qtc">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/intervalo-qtc">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Corrected QT (QTc) Calculator — Bazett, Fridericia, Framingham &amp; Hodges | CalcFisio">
+  <meta property="og:description" content="Compute QTc from heart rate or RR interval comparing Bazett, Fridericia, Framingham, and Hodges with automatic extreme-rate guidance.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/corrected-qt-qtc">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Corrected QT Interval (QTc)",
+  "url": "https://calcfisio.com/en/calculators/corrected-qt-qtc",
+  "inLanguage": "en",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Internal Medicine"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine" aria-current="page">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/intervalo-qtc.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#internal-medicine">Internal Medicine</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">QTc Interval</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Corrected QT Interval (QTc)</h1>
+      <p class="page-header__lead">Adjust measured QT for heart rate or RR interval across 4 standard formulas (Bazett, Fridericia, Framingham, Hodges).</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="Corrected QT interval calculator">
+      <div class="panel">
+        <h2 class="panel__title">ECG measurements</h2>
+        <p class="panel__subtitle">Compares Bazett, Fridericia, Framingham, and Hodges.</p>
+
+        <div class="preset-bar" role="group" aria-label="Examples">
+          <span class="preset-bar__label">Examples</span>
+          <button type="button" class="preset-btn" data-qtc-preset data-qt="390" data-hr="70" data-sex="male">Normal</button>
+          <button type="button" class="preset-btn" data-qtc-preset data-qt="340" data-hr="120" data-sex="male">Tachycardia 120</button>
+          <button type="button" class="preset-btn" data-qtc-preset data-qt="460" data-hr="48" data-sex="male">Bradycardia 48</button>
+          <button type="button" class="preset-btn" data-qtc-preset data-qt="490" data-hr="68" data-sex="female">Prolonged 490</button>
+        </div>
+
+        <form id="qtc-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="field-group">
+            <span class="field-label">Biological sex (cutoffs)</span>
+            <div class="segmented-control ped-sex-toggle" role="group">
+              <button type="button" class="segmented-control__btn" data-qtc-sex="male" aria-pressed="true">Male (≤450 ms)</button>
+              <button type="button" class="segmented-control__btn" data-qtc-sex="female" aria-pressed="false">Female (≤460 ms)</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="qtc-qt" class="field-label">Measured QT interval</label>
+              <span class="field-ref">150–800 ms</span>
+            </div>
+            <input id="qtc-qt" type="text" inputmode="decimal" class="field-input" value="390">
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <span class="field-label">Rate input</span>
+              <div class="segmented-control" role="group">
+                <button type="button" class="segmented-control__btn" data-qtc-mode="hr" aria-pressed="true">HR (bpm)</button>
+                <button type="button" class="segmented-control__btn" data-qtc-mode="rr" aria-pressed="false">RR (ms)</button>
+              </div>
+            </div>
+            <div id="qtc-hr-wrap">
+              <input id="qtc-hr" type="text" inputmode="decimal" class="field-input" value="70" placeholder="e.g. 70">
+            </div>
+            <div id="qtc-rr-wrap" hidden>
+              <input id="qtc-rr" type="text" inputmode="decimal" class="field-input" value="857" placeholder="e.g. 857">
+            </div>
+          </div>
+          <p id="qtc-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="result-primary">
+          <div class="result-label">Corrected QT (QTc)</div>
+          <div class="result-value-row">
+            <span id="qtc-value" class="result-value">—</span>
+            <span class="result-unit">ms</span>
+          </div>
+          <div id="qtc-src" class="result-ref"></div>
+          <span id="qtc-badge" class="status-badge"></span>
+          <p id="qtc-desc" class="field-hint" style="margin-top:0.65rem;"></p>
+        </div>
+
+        <p id="qtc-rate-note" class="ped-note" style="margin-top:0.85rem;" hidden></p>
+
+        <div class="oph-metrics-grid" style="margin-top:1rem;">
+          <div class="oph-metric">
+            <span class="oph-metric__label">Bazett (QT / √RR)</span>
+            <span id="qtc-baz" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Best at 60–100 bpm</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Fridericia (QT / ∛RR)</span>
+            <span id="qtc-fri" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Better at extreme HR</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Framingham</span>
+            <span id="qtc-fra" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">QT + 154·(1 − RR)</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Hodges</span>
+            <span id="qtc-hod" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">QT + 1.75·(HR − 60)</span>
+          </div>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="qtc-copy" class="btn btn--secondary" data-copy-label>Copy result</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>Why compare formulas</h2>
+        <p><strong>Bazett</strong> (<code>QT / √RR</code>) overcorrects during tachycardia (&gt; 100 bpm) and undercorrects during bradycardia (&lt; 60 bpm). At extreme rates, <strong>Fridericia</strong> (<code>QT / ∛RR</code>), <strong>Framingham</strong>, or <strong>Hodges</strong> are generally preferred.</p>
+      
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool. Wide QRS complexes, bundle branch blocks, and atrial fibrillation require dedicated ECG review.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#internal-medicine" class="btn btn--secondary">← Back to Internal Medicine</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational calculators for ophthalmology, pediatrics, internal milieu, and internal medicine. They do not replace clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/clinica-medica.js" defer></script>
+</body>
+</html>

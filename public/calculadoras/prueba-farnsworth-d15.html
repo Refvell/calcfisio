@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calculadora Prueba de Farnsworth D-15 (Gráfico Polar y Puntuación) | CalcFisio</title>
+  <meta name="description" content="Graficá y puntuá la prueba de Farnsworth D-15 y Lanthony D-15 (desaturado) en tiempo real. Generá el diagrama polar SVG con ejes Protán, Deután y Tritán, ángulo de confusión, C-index, S-index y TES según Vingrys y King-Smith.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/farnsworth-d15-test">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Calculadora Prueba de Farnsworth D-15 (Gráfico Polar y Puntuación) | CalcFisio">
+  <meta property="og:description" content="Herramienta online en español para puntuar el test Farnsworth D-15 y Lanthony D-15 con diagrama polar vectorial SVG y métricas cuantitativas de Vingrys y King-Smith (1988).">
+  <meta property="og:url" content="https://calcfisio.com/calculadoras/prueba-farnsworth-d15">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC: aplica modo claro u oscuro antes del primer render -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Estilos compartidos: NO duplicar CSS aquí -->
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Calculadora de la Prueba de Farnsworth D-15",
+    "url": "https://calcfisio.com/calculadoras/prueba-farnsworth-d15",
+    "inLanguage": "es",
+    "about": {
+      "@type": "MedicalTest",
+      "name": "Prueba dicotómica de Farnsworth Panel D-15 y Lanthony D-15 desaturado"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio, inicio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Especialidades médicas">
+          <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#oftalmologia" aria-current="page">Oftalmología</a></li>
+            <li><a href="/#pediatria">Pediatría</a></li>
+            <li><a href="/#medio-interno">Medio Interno</a></li>
+            <li><a href="/#clinica">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/calculators/farnsworth-d15-test.html" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/#oftalmologia">Oftalmología</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Prueba de Farnsworth D-15</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Calculadora de la Prueba de Farnsworth D-15</h1>
+      <p class="page-header__lead">
+        Ingresá el orden de los 15 discos tras la ficha piloto (P) para obtener al instante el gráfico polar SVG con los ejes Protán, Deután y Tritán y la puntuación cuantitativa de Vingrys y King-Smith (1988).
+      </p>
+    </header>
+
+    <section class="calc-layout" aria-label="Calculadora interactiva Farnsworth D-15">
+      <!-- Panel izquierdo: Secuencia y configuración -->
+      <div class="panel">
+        <h2 class="panel__title">Orden de los discos</h2>
+        <p class="panel__subtitle">Seleccioná cada ficha en el orden colocado por la persona evaluada o pegá la secuencia completa.</p>
+
+        <div class="d15-controls-row">
+          <div class="d15-control-group">
+            <span class="d15-control-label">Tipo de prueba</span>
+            <div class="segmented-control" role="group" aria-label="Tipo de prueba D-15">
+              <button type="button" class="segmented-control__btn" data-d15-test="standard" aria-pressed="true">Farnsworth D-15</button>
+              <button type="button" class="segmented-control__btn" data-d15-test="desaturated" aria-pressed="false">Lanthony D-15</button>
+            </div>
+          </div>
+
+          <div class="d15-control-group">
+            <span class="d15-control-label">Ojo evaluado</span>
+            <div class="segmented-control" role="group" aria-label="Ojo evaluado">
+              <button type="button" class="segmented-control__btn" data-d15-eye="OD" aria-pressed="true">OD</button>
+              <button type="button" class="segmented-control__btn" data-d15-eye="OI" aria-pressed="false">OI</button>
+              <button type="button" class="segmented-control__btn" data-d15-eye="Binocular" aria-pressed="false">Binocular</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="preset-bar" role="group" aria-label="Casos clínicos de ejemplo">
+          <span class="preset-bar__label">Casos rápidos</span>
+          <button type="button" class="preset-btn is-active" data-d15-preset="normal">Normal</button>
+          <button type="button" class="preset-btn" data-d15-preset="protan">Protán</button>
+          <button type="button" class="preset-btn" data-d15-preset="deutan">Deután</button>
+          <button type="button" class="preset-btn" data-d15-preset="tritan">Tritán</button>
+          <button type="button" class="preset-btn" data-d15-preset="difuso">Difuso</button>
+        </div>
+
+        <div class="field-group" style="margin-bottom: 1rem;">
+          <div class="field-header">
+            <label for="d15-sequence-input" class="field-label">Secuencia rápida</label>
+            <span class="field-ref">15 números (1–15)</span>
+          </div>
+          <div class="d15-seq-row">
+            <input
+              id="d15-sequence-input"
+              type="text"
+              class="d15-seq-input"
+              placeholder="Ej: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15"
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <button type="button" id="d15-apply-seq" class="btn btn--secondary btn--sm">Aplicar</button>
+          </div>
+          <p class="field-hint">Acepta números separados por coma, espacio o guion (ignora la «P» inicial si la incluís).</p>
+        </div>
+
+        <div id="d15-validation-bar" class="d15-validation-bar" role="status" aria-live="polite">
+          <span class="d15-validation-dot" aria-hidden="true"></span>
+          <span id="d15-validation-text">Secuencia válida: los 15 discos están presentes sin repeticiones.</span>
+        </div>
+
+        <div id="d15-slots" class="d15-slots-grid" aria-label="Selector visual de las 15 fichas"></div>
+
+        <label class="d15-option-row" for="d15-fm100-toggle">
+          <input id="d15-fm100-toggle" type="checkbox">
+          <span>Calcular también TES estilo FM-100 (opcional)</span>
+        </label>
+
+        <div class="form-actions">
+          <button type="button" id="d15-reset" class="btn btn--secondary btn--sm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+            <span>Restablecer (1–15)</span>
+          </button>
+          <button type="button" id="d15-shuffle" class="btn btn--ghost btn--sm">Mezclar al azar</button>
+        </div>
+      </div>
+
+      <!-- Panel derecho: Gráfico polar y resultados -->
+      <div class="panel" aria-live="polite" aria-atomic="false">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Clasificación orientativa</span>
+              <span id="d15-status-badge" class="status-badge" data-status="normal">Normal</span>
+            </div>
+            <p id="d15-class-label" style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.25rem;">
+              Visión cromática normal (orden perfecto)
+            </p>
+            <p class="result-ref">Criterio combinado: C-index ≤ 1,78 y &lt; 2 cruces mayores (Vingrys y King-Smith, 1988).</p>
+          </div>
+
+          <div class="d15-chart-card">
+            <div class="d15-chart-header">
+              <span class="d15-chart-title">Gráfico polar vectorial</span>
+              <div class="segmented-control" role="group" aria-label="Vista del gráfico">
+                <button type="button" class="segmented-control__btn" data-d15-view="classic" aria-pressed="true">Clásico D-15</button>
+                <button type="button" class="segmented-control__btn" data-d15-view="cieluv" aria-pressed="false">CIELUV u*v*</button>
+              </div>
+            </div>
+
+            <div id="d15-svg-wrap" class="d15-svg-wrap"></div>
+
+            <div class="d15-legend" aria-label="Leyenda del gráfico">
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--protan"></span>Protán</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--deutan"></span>Deután</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--tritan"></span>Tritán</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--solid d15-legend__line--path"></span>Secuencia</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--solid d15-legend__line--crossing"></span>Cruce mayor</span>
+            </div>
+          </div>
+
+          <div class="d15-metrics-grid" aria-label="Índices cuantitativos D-15">
+            <div class="d15-metric">
+              <span class="d15-metric__label">Ángulo de confusión</span>
+              <span id="d15-angle" class="d15-metric__val">+62,0°</span>
+              <span class="d15-metric__hint">Tipo de eje</span>
+            </div>
+            <div class="d15-metric">
+              <span class="d15-metric__label">C-index</span>
+              <span id="d15-c-index" class="d15-metric__val">1,00</span>
+              <span class="d15-metric__hint">Normal ≤ 1,78</span>
+            </div>
+            <div class="d15-metric">
+              <span class="d15-metric__label">S-index</span>
+              <span id="d15-s-index" class="d15-metric__val">1,38</span>
+              <span class="d15-metric__hint">Polaridad ≥ 1,80</span>
+            </div>
+            <div class="d15-metric">
+              <span class="d15-metric__label">TES (Vingrys)</span>
+              <span id="d15-tes" class="d15-metric__val">11,4</span>
+              <span class="d15-metric__hint">Ideal 11,4 / 6,3</span>
+            </div>
+            <div class="d15-metric">
+              <span class="d15-metric__label">Cruces / Menores</span>
+              <span id="d15-crossings" class="d15-metric__val">0 / 0</span>
+              <span class="d15-metric__hint">Salto ≥4 / 2–3</span>
+            </div>
+            <div class="d15-metric">
+              <span class="d15-metric__label">TCDS (CCI)</span>
+              <span id="d15-cci" class="d15-metric__val">164,5 (1,00)</span>
+              <span class="d15-metric__hint">Suma ΔE CIELUV</span>
+            </div>
+            <div id="d15-fm100-card" class="d15-metric" hidden>
+              <span class="d15-metric__label">TES estilo FM-100</span>
+              <span id="d15-fm100-val" class="d15-metric__val">0</span>
+              <span class="d15-metric__hint">Orden perfecto = 0</span>
+            </div>
+          </div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Radios de giro (momento de inercia)</div>
+            <div id="d15-formula-detail" class="formula-box__symbolic">R_mayor = 9,23 · R_menor = 6,71 · C-index = R_mayor / 9,23 = 1,00</div>
+          </div>
+
+          <div id="d15-clinical-note" class="clinical-note" role="status"></div>
+
+          <div class="action-row">
+            <button type="button" id="d15-download-svg" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Descargar gráfico SVG</span>
+            </button>
+            <button type="button" id="d15-copy-report" class="btn btn--secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span data-copy-label>Copiar informe</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional). Descomentá cuando actives tu cuenta. -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <!-- Explicación práctica y didáctica -->
+    <article class="didactic-section" aria-labelledby="d15-guia-titulo">
+      <section>
+        <h2 id="d15-guia-titulo">Cómo interpretar el gráfico polar y la puntuación</h2>
+        <p>
+          La <strong>prueba dicotómica Farnsworth D-15</strong> evalúa la discriminación cromática pidiendo ordenar 15 fichas de tono progresivo a partir de una ficha piloto fija (<strong>P</strong>). En el diagrama polar, un orden normal dibuja un contorno circular suave alrededor del perímetro; cuando existen confusiones importantes entre colores opuestos aparecen <em>cruces diametrales</em> paralelos a alguno de los ejes de confusión (<strong>Protán</strong>, <strong>Deután</strong> o <strong>Tritán</strong>).
+        </p>
+
+        <ol class="step-list">
+          <li>
+            <div class="step-list__body">
+              <strong>Vectores de diferencia de color (CIE 1976 L*u*v*)</strong>
+              <p>Cada paso consecutivo entre la ficha <code>k</code> y la ficha <code>k+1</code> genera un vector <code>(Δu*, Δv*)</code> usando las coordenadas estándar publicadas por Vingrys y King-Smith (1988). La suma de longitudes de los 15 vectores es el <code>TCDS</code> y su cociente respecto al orden perfecto (<code>164,5</code> en D-15 estándar; <code>87,6</code> en Lanthony) produce el <code>CCI</code>.</p>
+            </div>
+          </li>
+          <li>
+            <div class="step-list__body">
+              <strong>Análisis de momento de inercia</strong>
+              <p>Para determinar el eje de error aunque haya saltos en sentidos opuestos, se calcula el ángulo principal <code>A</code> con <code>tan(2A) = 2·Σ(Δu*·Δv*) / Σ(Δu*² − Δv*²)</code>. De sus dos momentos principales se obtienen los radios de giro <code>R_mayor</code> y <code>R_menor</code>.</p>
+            </div>
+          </li>
+          <li>
+            <div class="step-list__body">
+              <strong>C-index, S-index y TES</strong>
+              <p>El <strong>C-index</strong> (<code>R_mayor / R_ideal</code>) cuantifica la severidad relativa al orden perfecto (<code>R_ideal = 9,23</code> en D-15 saturado y <code>5,12</code> en Lanthony desaturado; normal <code>≤ 1,78</code>). El <strong>S-index</strong> (<code>R_mayor / R_menor</code>) indica polaridad: valores altos (<code>≥ 1,80</code>) sugieren errores alineados en un solo eje, mientras que valores bajos indican dispersión aleatoria o difusa. El <strong>TES</strong> es <code>√(R_mayor² + R_menor²)</code>.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>Valores orientativos de referencia</h3>
+        <div class="table-wrap">
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th scope="col">Patrón</th>
+                <th scope="col">Ángulo de confusión</th>
+                <th scope="col">C-index / S-index habituales</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Normal</strong></td>
+                <td>~+62° en orden perfecto (no aplica si C ≤ 1,40)</td>
+                <td>C-index 1,00 – 1,78 · &lt; 2 cruces mayores</td>
+              </tr>
+              <tr>
+                <td><strong>Protán (conos L)</strong></td>
+                <td>+0,7° a +25° (media dicrómata: +8,8°)</td>
+                <td>C-index &gt; 1,78 · S-index elevado (≥ 1,80)</td>
+              </tr>
+              <tr>
+                <td><strong>Deután (conos M)</strong></td>
+                <td>−25° a +0,7° (media dicrómata: −7,4°)</td>
+                <td>C-index &gt; 1,78 · S-index elevado (≥ 1,80)</td>
+              </tr>
+              <tr>
+                <td><strong>Tritán (conos S)</strong></td>
+                <td>±65° a ±90° (media: −82,8°)</td>
+                <td>C-index &gt; 1,78 · S-index elevado (≥ 1,80)</td>
+              </tr>
+              <tr>
+                <td><strong>Difuso / anárquico</strong></td>
+                <td>Sin eje dominante claro</td>
+                <td>C-index &gt; 1,78 · S-index bajo (&lt; 1,80)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h3>Farnsworth D-15 vs. Lanthony D-15 desaturado</h3>
+        <p>
+          La versión <strong>Farnsworth D-15 (saturada)</strong> detecta principalmente discromatopsias moderadas a severas. La variante <strong>Lanthony D-15 (desaturada)</strong> utiliza colores más claros y con menor saturación, por lo que resulta más sensible para alteraciones leves o adquiridas (como maculopatías, neuropatía óptica o exposición ocupacional a tóxicos). La pestaña <em>CIELUV u*v*</em> del gráfico permite ver la geometría real más compacta del panel desaturado.
+        </p>
+        <p>
+          <em>Referencias:</em> Farnsworth D. (1947), Manual del test dicotómico D-15; Lanthony P. (1978), <em>Documenta Ophthalmologica</em>; Vingrys A. J. &amp; King-Smith P. E. (1988), <em>Investigative Ophthalmology &amp; Visual Science</em>, 29(1): 50–63.
+        </p>
+      </section>
+
+      <aside class="disclaimer">
+        <strong>Aviso educativo:</strong> Esta herramienta realiza únicamente el cálculo y graficado a partir de la secuencia obtenida en la prueba física. Los colores mostrados en pantalla son orientativos y no sustituyen discos Munsell calibrados bajo iluminación estándar (CIE C / D65). Su resultado tiene fines educativos y de apoyo académico, y no constituye un diagnóstico médico ni reemplaza la evaluación por oftalmología u optometría.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Bloque inferior (opcional). -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/" class="btn btn--secondary">← Volver al catálogo de calculadoras</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">Calculadoras de fisiología y ciencias de la salud en español con fines educativos.</p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="/#oftalmologia">Oftalmología</a>
+          <a href="/#pediatria">Pediatría</a>
+          <a href="/#medio-interno">Medio Interno</a>
+          <a href="/#clinica">Clínica Médica</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts compartidos y módulo D-15 -->
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/farnsworth-d15.js" defer></script>
+</body>
+</html>

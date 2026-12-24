@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Dosis de Hidroxicloroquina (AAO 2016 vs Ideal) | CalcFisio</title>
+  <meta name="description" content="Calculá la dosis diaria de hidroxicloroquina por peso real (AAO 2016 ≤ 5 mg/kg) vs peso ideal Devine (2011 ≤ 6,5 mg/kg) y esquema semanal de 200 mg.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/hydroxychloroquine-dosing">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Calculadora de Dosis de Hidroxicloroquina (AAO 2016 vs Ideal) | CalcFisio">
+  <meta property="og:description" content="Calculá la dosis diaria de hidroxicloroquina por peso real (AAO 2016 ≤ 5 mg/kg) vs peso ideal Devine (2011 ≤ 6,5 mg/kg) y esquema semanal de 200 mg.">
+  <meta property="og:url" content="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Calculadora de Dosis de Hidroxicloroquina",
+    "url": "https://calcfisio.com/calculadoras/dosis-hidroxicloroquina",
+    "inLanguage": "es",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Clínica Médica"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="hcq-dosing">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categorías">
+          <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#oftalmologia">Oftalmología</a></li>
+            <li><a href="/#pediatria">Pediatría</a></li>
+            <li><a href="/#medio-interno">Medio Interno</a></li>
+            <li><a href="/#clinica" aria-current="page">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/calculators/hydroxychloroquine-dosing.html" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/#clinica">Clínica Médica</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Hidroxicloroquina</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Calculadora de Dosis de Hidroxicloroquina</h1>
+      <p class="page-header__lead">Evaluá riesgo de toxicidad retiniana comparando el criterio AAO 2016 (peso real ≤ 5,0 mg/kg/día) frente a AAO 2011 (peso ideal Devine ≤ 6,5 mg/kg/día) con pauta semanal en comprimidos de 200 mg.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="Calculadora de dosis de hidroxicloroquina">
+      <div class="panel">
+        <h2 class="panel__title">Datos antropométricos y pauta</h2>
+        <div class="oph-tabs" role="group" aria-label="Sexo biológico (Devine)">
+          <button type="button" class="oph-tab" data-hcq-sex="female" aria-pressed="true">Femenino</button>
+          <button type="button" class="oph-tab" data-hcq-sex="male" aria-pressed="false">Masculino</button>
+        </div>
+
+        <div class="calc-form" style="margin-top:0.85rem;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="hcq-weight" class="field-label">Peso real</label>
+              <div class="input-unit-row">
+                <input id="hcq-weight" type="text" inputmode="decimal" class="field-input" value="62">
+                <select id="hcq-weight-unit" class="field-unit-select" aria-label="Unidad de peso"><option value="kg" selected>kg</option><option value="lb">lb</option></select>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="hcq-height" class="field-label">Estatura</label>
+              <div class="input-unit-row">
+                <input id="hcq-height" type="text" inputmode="decimal" class="field-input" value="162">
+                <select id="hcq-height-unit" class="field-unit-select" aria-label="Unidad de estatura"><option value="cm" selected>cm</option><option value="in">in</option></select>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="hcq-dose" class="field-label">Dosis diaria actual (mg)</label>
+              <input id="hcq-dose" type="text" inputmode="decimal" class="field-input" value="400">
+            </div>
+            <div class="field-group">
+              <label for="hcq-years" class="field-label">Duración (años)</label>
+              <input id="hcq-years" type="text" inputmode="decimal" class="field-input" value="3">
+            </div>
+          </div>
+
+          <div class="presets">
+            <span class="presets__label">Dosis habituales:</span>
+            <button type="button" class="preset-btn" data-hcq-dose="200">200 mg</button>
+            <button type="button" class="preset-btn" data-hcq-dose="300">300 mg</button>
+            <button type="button" class="preset-btn" data-hcq-dose="400">400 mg</button>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Factores de riesgo mayores (AAO 2016)</span>
+            <div class="oph-checklist">
+              <label class="oph-check-item"><input id="hcq-rf-renal" type="checkbox"><div><strong>Enfermedad renal crónica</strong><span>TFG reducida disminuye depuración</span></div></label>
+              <label class="oph-check-item"><input id="hcq-rf-tamoxifen" type="checkbox"><div><strong>Tamoxifeno concomitante</strong><span>Aumenta riesgo ~5 veces</span></div></label>
+              <label class="oph-check-item"><input id="hcq-rf-macula" type="checkbox"><div><strong>Maculopatía previa</strong><span>Dificulta detección y eleva riesgo</span></div></label>
+            </div>
+          </div>
+          <p id="hcq-error" class="field-message field-message--error" role="alert" hidden></p>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Evaluación de riesgo retiniano</span>
+              <span id="hcq-risk-badge" class="status-badge" data-status="normal">—</span>
+            </div>
+            <div class="oph-metrics-grid" style="margin-top:0.5rem;">
+              <div class="oph-metric"><span class="oph-metric__label">AAO 2016 (Peso real ≤ 5,0)</span><span id="hcq-out-abw" class="oph-metric__val">—</span><span class="oph-metric__hint">Máx.: <span id="hcq-out-abw-max">—</span></span></div>
+              <div class="oph-metric"><span class="oph-metric__label">AAO 2011 (Peso ideal ≤ 6,5)</span><span id="hcq-out-ibw" class="oph-metric__val">—</span><span class="oph-metric__hint">PI <span id="hcq-out-ibw-val">—</span> · Máx. <span id="hcq-out-ibw-max">—</span></span></div>
+            </div>
+          </div>
+
+          <div id="hcq-out-schedule" class="oph-schedule-box">—</div>
+
+          <div class="oph-metrics-grid">
+            <div class="oph-metric"><span class="oph-metric__label">Dosis acumulada aprox.</span><span id="hcq-out-cum" class="oph-metric__val">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Referencia</span><span class="oph-metric__val" style="font-size:0.86rem;">AAO 2016</span><span class="oph-metric__hint">CV 10-2 + OCT-SD</span></div>
+          </div>
+
+          <p id="hcq-out-screen" class="clinical-note"></p>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copiar resumen</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>¿Peso real o peso ideal?</h2>
+        <p>Las guías <strong>AAO 2016</strong> recomiendan calcular la hidroxicloroquina sobre <strong>peso real (≤ 5,0 mg/kg/día)</strong> porque predice mejor el riesgo de retinopatía que el peso ideal. La fórmula de Devine (<code>50 / 45,5 + 2,3 × [pulgadas − 60]</code>) se mantiene visible a fines comparativos con la guía previa de 2011 (≤ 6,5 mg/kg/día).</p>
+      </section>
+      <aside class="disclaimer">
+        <strong>Aviso educativo:</strong> Coordiná cualquier modificación de dosis con reumatología o el médico prescriptor. Herramienta de apoyo educativo y tamizaje.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/#clinica" class="btn btn--secondary">← Volver al catálogo de Clínica Médica</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Calculadoras de fisiología y clínica médica con fines educativos. No reemplazan la evaluación ni el criterio profesional.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="/#oftalmologia">Oftalmología</a>
+          <a href="/#pediatria">Pediatría</a>
+          <a href="/#medio-interno">Medio Interno</a>
+          <a href="/#clinica">Clínica Médica</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-clinical.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topical Steroid Taper Schedule Generator (Printable) | CalcFisio</title>
+  <meta name="description" content="Generate a dated ophthalmic corticosteroid drop taper calendar ready to print or copy for patients, including estimated 5 mL bottle count.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/steroid-taper-schedule">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/descenso-corticoides-topicos">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/steroid-taper-schedule">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/descenso-corticoides-topicos">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Topical Steroid Taper Schedule Generator (Printable) | CalcFisio">
+  <meta property="og:description" content="Generate a dated ophthalmic corticosteroid drop taper calendar ready to print or copy for patients, including estimated 5 mL bottle count.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/steroid-taper-schedule">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Topical Steroid Taper Schedule Generator",
+    "url": "https://calcfisio.com/en/calculators/steroid-taper-schedule",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Ophthalmology"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="steroid-taper">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categories">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/descenso-corticoides-topicos.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container is-printable-schedule">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Steroid taper</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Topical Steroid Taper Schedule Generator</h1>
+      <p class="page-header__lead">Select the drop, eye, starting frequency, and step duration to generate a clear dated calendar ready to print or copy.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="Topical steroid taper generator">
+      <div class="panel">
+        <h2 class="panel__title">Configure regimen</h2>
+        <div class="calc-form">
+          <div class="field-group">
+            <label for="st-drug" class="field-label">Topical corticosteroid</label>
+            <select id="st-drug" class="oph-input-select">
+              <option value="Prednisolone acetate 1%">Prednisolone acetate 1%</option>
+              <option value="Dexamethasone 0.1%">Dexamethasone 0.1%</option>
+              <option value="Loteprednol etabonate 0.5%">Loteprednol etabonate 0.5%</option>
+              <option value="Fluorometholone 0.1%">Fluorometholone 0.1%</option>
+              <option value="Difluprednate 0.05%">Difluprednate 0.05%</option>
+              <option value="custom">Other (custom)…</option>
+            </select>
+            <input id="st-drug-custom" type="text" class="field-input" placeholder="Enter drop name" hidden style="margin-top:0.5rem;">
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Eye</span>
+            <div class="oph-tabs" role="group" aria-label="Eye">
+              <button type="button" class="oph-tab" data-st-eye="OD" aria-pressed="true">OD</button>
+              <button type="button" class="oph-tab" data-st-eye="OS" aria-pressed="false">OS</button>
+              <button type="button" class="oph-tab" data-st-eye="OU" aria-pressed="false">OU (both)</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="st-freq" class="field-label">Starting frequency</label>
+            <select id="st-freq" class="oph-input-select">
+              <option value="q1h">Every 1 h (while awake)</option>
+              <option value="q2h">Every 2 h (while awake)</option>
+              <option value="q4h">6× daily (q4h)</option>
+              <option value="qid" selected>4× daily (q6h · QID)</option>
+              <option value="tid">3× daily (q8h · TID)</option>
+              <option value="bid">2× daily (q12h · BID)</option>
+              <option value="qd">Once daily (QD)</option>
+            </select>
+          </div>
+
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="st-step-days" class="field-label">Days per step</label>
+              <input id="st-step-days" type="text" inputmode="numeric" class="field-input" value="7">
+            </div>
+            <div class="field-group">
+              <label for="st-date" class="field-label">Start date</label>
+              <input id="st-date" type="date" class="oph-inline-date">
+            </div>
+          </div>
+
+          <div class="presets">
+            <span class="presets__label">Duration:</span>
+            <button type="button" class="preset-btn" data-st-days="3">3 days</button>
+            <button type="button" class="preset-btn" data-st-days="5">5 days</button>
+            <button type="button" class="preset-btn" data-st-days="7">1 week</button>
+            <button type="button" class="preset-btn" data-st-days="14">2 weeks</button>
+          </div>
+
+          <label class="oph-check-item">
+            <input id="st-qod" type="checkbox">
+            <div><strong>Add alternate-day tail step</strong><span>1 drop every other day (QOD) at end</span></div>
+          </label>
+          <p id="st-error" class="field-message field-message--error" role="alert" hidden></p>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="oph-taper-print-header">
+          <h2 id="st-print-title">Topical Steroid Taper Schedule</h2>
+          <p id="st-print-meta">—</p>
+        </div>
+
+        <div class="results-stack">
+          <div class="oph-metrics-grid oph-metrics-grid--3">
+            <div class="oph-metric"><span class="oph-metric__label">Date span</span><span id="st-summary" class="oph-metric__val" style="font-size:0.86rem;">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Total duration</span><span id="st-total-days" class="oph-metric__val" style="font-size:0.9rem;">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Est. bottles</span><span id="st-bottles" class="oph-metric__val" style="font-size:0.9rem;">—</span></div>
+          </div>
+
+          <div class="oph-table-wrap">
+            <table class="oph-table">
+              <thead><tr><th>#</th><th>Frequency</th><th>Dates</th><th>Days</th><th style="text-align:center;">Done</th></tr></thead>
+              <tbody id="st-table-body"></tbody>
+            </table>
+          </div>
+
+          <div class="action-row no-print">
+            <button type="button" id="st-print" class="btn btn--primary">Print schedule</button>
+            <button type="button" id="copy-result" class="btn btn--secondary"><span data-copy-label>Copy text</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>Practical patient handout notes</h2>
+        <p>Bottle estimates assume ~95–100 drops per 5 mL bottle (doubled when treating both eyes). Remind patients to shake ophthalmic suspensions before use and return urgently for worsening pain, redness, or decreased vision.</p>
+      </section>
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Taper speed depends on diagnosis, inflammation severity, and IOP response. Always tailor to the individual patient.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational physiology and ophthalmology calculators. They do not replace clinical judgment or a licensed eye exam.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-clinical.js" defer></script>
+</body>
+</html>

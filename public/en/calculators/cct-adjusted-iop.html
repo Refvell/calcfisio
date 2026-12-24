@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CCT-Adjusted IOP Calculator (Dresdner, Ehlers, Doughty) | CalcFisio</title>
+  <meta name="description" content="Estimate pachymetry-adjusted intraocular pressure comparing Dresdner/Kohlhaas (2006), Ehlers (1975), and Doughty &amp; Zaman (2000) formulas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/cct-adjusted-iop">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/pio-corregida-paquimetria">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cct-adjusted-iop">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/pio-corregida-paquimetria">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="CCT-Adjusted IOP Calculator (Dresdner, Ehlers, Doughty) | CalcFisio">
+  <meta property="og:description" content="Estimate pachymetry-adjusted intraocular pressure comparing Dresdner/Kohlhaas (2006), Ehlers (1975), and Doughty &amp; Zaman (2000) formulas.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/cct-adjusted-iop">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "CCT-Adjusted Intraocular Pressure (IOP)",
+    "url": "https://calcfisio.com/en/calculators/cct-adjusted-iop",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Ophthalmology"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="cct-iop">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categories">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/pio-corregida-paquimetria.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">CCT-adjusted IOP</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">CCT-Adjusted Intraocular Pressure (IOP)</h1>
+      <p class="page-header__lead">Compare Goldmann applanation IOP across three classic pachymetry adjustment formulas: Dresdner/Kohlhaas (2006), Ehlers (1975), and Doughty (2000).</p>
+    </header>
+
+    <section class="calc-layout" aria-label="CCT-adjusted IOP calculator">
+      <div class="panel">
+        <h2 class="panel__title">Tonometry inputs</h2>
+        <div class="oph-tabs" role="group" aria-label="Primary formula">
+          <button type="button" class="oph-tab" data-iop-formula="dresdner" aria-pressed="true">Dresdner / Kohlhaas</button>
+          <button type="button" class="oph-tab" data-iop-formula="ehlers" aria-pressed="false">Ehlers</button>
+          <button type="button" class="oph-tab" data-iop-formula="doughty" aria-pressed="false">Doughty</button>
+        </div>
+
+        <div class="calc-form" style="margin-top:0.85rem;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="iop-val" class="field-label">Measured GAT IOP</label>
+              <div class="input-unit-row">
+                <input id="iop-val" type="text" inputmode="decimal" class="field-input" value="18">
+                <span class="field-unit-static">mmHg</span>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="iop-cct" class="field-label">Pachymetry (CCT)</label>
+              <div class="input-unit-row">
+                <input id="iop-cct" type="text" inputmode="numeric" class="field-input" value="500">
+                <span class="field-unit-static">µm</span>
+              </div>
+            </div>
+          </div>
+          <p id="iop-error" class="field-message field-message--error" role="alert" hidden></p>
+
+          <div class="presets">
+            <span class="presets__label">Examples:</span>
+            <button type="button" class="preset-btn" data-iop-preset="18,500">Thin (500 µm)</button>
+            <button type="button" class="preset-btn" data-iop-preset="16,550">Average (550 µm)</button>
+            <button type="button" class="preset-btn" data-iop-preset="24,620">Thick (620 µm)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Estimated adjusted IOP</span>
+              <span id="iop-badge" class="status-badge" data-status="normal">—</span>
+            </div>
+            <div class="result-card__value-row">
+              <span id="iop-out-val" class="result-value">—</span>
+              <span class="result-unit">mmHg</span>
+            </div>
+            <p class="result-ref">Adjustment: <strong id="iop-out-delta">—</strong> · <span id="iop-cct-class">—</span></p>
+          </div>
+
+          <div class="oph-table-wrap">
+            <table class="oph-table">
+              <thead><tr><th>Formula</th><th>Ref. CCT</th><th>ΔIOP</th><th>Adjusted IOP</th></tr></thead>
+              <tbody id="iop-table-body"></tbody>
+            </table>
+          </div>
+
+          <p id="iop-note" class="clinical-note clinical-note--warning"></p>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copy comparison</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>Classic corneal thickness formulas</h2>
+        <ul class="oph-steps-compact">
+          <li><strong>Dresdner / Kohlhaas (2006):</strong> <code>ΔIOP = −0.0423 × CCT + 23.28</code> (~1 mmHg per 25 µm from 550 µm).</li>
+          <li><strong>Ehlers (1975):</strong> <code>ΔIOP = 0.071 × (545 − CCT)</code> (±0.71 mmHg per 10 µm).</li>
+          <li><strong>Doughty &amp; Zaman (2000):</strong> <code>ΔIOP = 0.05 × (545 − CCT)</code> (±2.5 mmHg per 50 µm).</li>
+        </ul>
+      </section>
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> AAO and EGS guidelines emphasize that linear CCT correction formulas are approximate only. Always record raw GAT IOP alongside CCT.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational physiology and ophthalmology calculators. They do not replace clinical judgment or a licensed eye exam.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-clinical.js" defer></script>
+</body>
+</html>

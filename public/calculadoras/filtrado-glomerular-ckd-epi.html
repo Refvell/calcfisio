@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora TFG CKD-EPI 2021 (Sin factor racial) y Estadios KDIGO | CalcFisio</title>
+  <meta name="description" content="Estimá la tasa de filtración glomerular (TFG / eGFR) con la ecuación CKD-EPI 2021 basada en creatinina sérica (mg/dL o µmol/L) sin factor racial y clasificación KDIGO G1–G5.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/egfr-ckd-epi">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Calculadora TFG CKD-EPI 2021 (Sin factor racial) y Estadios KDIGO | CalcFisio">
+  <meta property="og:description" content="Estimá la tasa de filtración glomerular (TFG / eGFR) con la ecuación CKD-EPI 2021 basada en creatinina sérica (mg/dL o µmol/L) sin factor racial y clasificación KDIGO G1–G5.">
+  <meta property="og:url" content="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Tasa de Filtración Glomerular (CKD-EPI 2021)",
+  "url": "https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi",
+  "inLanguage": "es",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Clínica Médica"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Especialidades médicas">
+          <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#oftalmologia">Oftalmología</a></li>
+            <li><a href="/#pediatria">Pediatría</a></li>
+            <li><a href="/#medio-interno">Medio Interno</a></li>
+            <li><a href="/#clinica" aria-current="page">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/calculators/egfr-ckd-epi.html" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/#clinica">Clínica Médica</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">TFG (CKD-EPI 2021)</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Tasa de Filtración Glomerular (CKD-EPI 2021)</h1>
+      <p class="page-header__lead">Estimación de la función renal en adultos mediante la ecuación CKD-EPI 2021 sin ajuste racial y clasificación automática KDIGO G1–G5.</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="Calculadora TFG CKD-EPI 2021">
+      <div class="panel">
+        <h2 class="panel__title">Parámetros del paciente adulto</h2>
+        <p class="panel__subtitle">Ecuación CKD-EPI 2021 con creatinina sérica sin factor racial (≥ 18 años).</p>
+
+        <div class="preset-bar" role="group" aria-label="Casos rápidos">
+          <span class="preset-bar__label">Ejemplos</span>
+          <button type="button" class="preset-btn" data-egfr-preset data-age="40" data-sex="male" data-cr="0.9">Sano 40a M</button>
+          <button type="button" class="preset-btn" data-egfr-preset data-age="72" data-sex="female" data-cr="1.2">72a F · 1,2</button>
+          <button type="button" class="preset-btn" data-egfr-preset data-age="68" data-sex="male" data-cr="2.1">ERC 68a M</button>
+          <button type="button" class="preset-btn" data-egfr-preset data-age="60" data-sex="female" data-cr="4.0">Avanzada 60a F</button>
+        </div>
+
+        <form id="egfr-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="field-group">
+            <span class="field-label">Sexo</span>
+            <div class="segmented-control ped-sex-toggle" role="group" aria-label="Sexo">
+              <button type="button" class="segmented-control__btn" data-egfr-sex="male" aria-pressed="true">Masculino</button>
+              <button type="button" class="segmented-control__btn" data-egfr-sex="female" aria-pressed="false">Femenino</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="egfr-age" class="field-label">Edad</label>
+              <span class="field-ref">18–115 años</span>
+            </div>
+            <input id="egfr-age" type="text" inputmode="decimal" class="field-input" value="50">
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="egfr-cr" class="field-label">Creatinina sérica</label>
+              <span class="field-ref">En estado estable</span>
+            </div>
+            <div class="input-unit-row">
+              <input id="egfr-cr" type="text" inputmode="decimal" class="field-input" value="1.0">
+              <label for="egfr-unit" class="sr-only">Unidad de creatinina</label>
+              <select id="egfr-unit" class="field-unit-select">
+                <option value="mg_dl" selected>mg/dL</option>
+                <option value="umol_l">µmol/L</option>
+              </select>
+            </div>
+            <p class="field-hint">Equivalente: <span id="egfr-cr-conv" class="mono">—</span></p>
+          </div>
+
+          <p id="egfr-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="result-primary">
+          <div class="result-label">TFG estimada (CKD-EPI 2021)</div>
+          <div class="result-value-row">
+            <span id="egfr-value" class="result-value">91,7</span>
+            <span class="result-unit">mL/min/1,73 m²</span>
+          </div>
+          <div class="result-ref">Categoría KDIGO: <strong id="egfr-stage">G1 (≥ 90)</strong></div>
+          <span id="egfr-badge" class="status-badge status-badge--ok"></span>
+        </div>
+
+        <div class="formula-box" style="margin-top:1rem;">
+          <div class="formula-box__label">Sustitución CKD-EPI 2021</div>
+          <code id="egfr-formula-live" class="formula-box__code"></code>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="egfr-copy" class="btn btn--secondary" data-copy-label>Copiar resultado</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>Ecuación CKD-EPI 2021 (creatinina, sin raza)</h2>
+        <p><code>TFG = 142 × min(Cr/κ, 1)^α × max(Cr/κ, 1)^(−1,200) × 0,9938^edad × (1,012 si mujer)</code></p>
+        <p>Donde <strong>κ = 0,7</strong> y <strong>α = −0,241</strong> en mujeres; <strong>κ = 0,9</strong> y <strong>α = −0,302</strong> en varones (creatinina sérica en mg/dL).</p>
+        <h3>Limitaciones prácticas</h3>
+        <p>Solo es válida en <strong>adultos (≥ 18 años)</strong> con función renal en estado estable. En extremos de masa muscular, embarazo, amputaciones o injuria renal aguda conviene complementar con cistatina C o depuración medida.</p>
+      
+      <aside class="disclaimer">
+        <strong>Aviso educativo:</strong> Herramienta educativa. La estadificación definitiva de enfermedad renal crónica requiere cronicidad (&gt; 3 meses) y evaluación conjunta de albuminuria (ACR) por un profesional.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/#clinica" class="btn btn--secondary">← Volver a Clínica Médica</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Calculadoras educativas de fisiología, pediatría, oftalmología y clínica médica. No reemplazan el criterio profesional.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="/#oftalmologia">Oftalmología</a>
+          <a href="/#pediatria">Pediatría</a>
+          <a href="/#medio-interno">Medio Interno</a>
+          <a href="/#clinica">Clínica Médica</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/clinica-medica.js" defer></script>
+</body>
+</html>

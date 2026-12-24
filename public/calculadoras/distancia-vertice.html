@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Distancia al Vértice (Gafas ↔ Lentes de Contacto) | CalcFisio</title>
+  <meta name="description" content="Calculá la compensación por distancia al vértice para graduaciones altas (±4,00 D o más) en lentes esféricas y esferocilíndricas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/calculadoras/distancia-vertice">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/distancia-vertice">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/vertex-distance">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/distancia-vertice">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Calculadora de Distancia al Vértice (Gafas ↔ Lentes de Contacto) | CalcFisio">
+  <meta property="og:description" content="Calculá la compensación por distancia al vértice para graduaciones altas (±4,00 D o más) en lentes esféricas y esferocilíndricas.">
+  <meta property="og:url" content="https://calcfisio.com/calculadoras/distancia-vertice">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Conversión de Distancia al Vértice",
+    "url": "https://calcfisio.com/calculadoras/distancia-vertice",
+    "inLanguage": "es",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Oftalmología"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="vertex-distance">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categorías">
+          <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#oftalmologia" aria-current="page">Oftalmología</a></li>
+            <li><a href="/#pediatria">Pediatría</a></li>
+            <li><a href="/#medio-interno">Medio Interno</a></li>
+            <li><a href="/#clinica">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/calculators/vertex-distance.html" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/#oftalmologia">Oftalmología</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Distancia al vértice</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Conversión de Distancia al Vértice</h1>
+      <p class="page-header__lead">Indispensable para adaptar lentes de contacto en graduaciones ≥ ±4,00 D. Convierte ambos meridianos principales de recetas esféricas o esferocilíndricas.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="Calculadora de distancia al vértice">
+      <div class="panel">
+        <h2 class="panel__title">Datos de refracción</h2>
+        <div class="oph-tabs" role="group" aria-label="Sentido de conversión">
+          <button type="button" class="oph-tab" data-vd-dir="spec-to-cl" aria-pressed="true">Gafas → LC (12→0 mm)</button>
+          <button type="button" class="oph-tab" data-vd-dir="cl-to-spec" aria-pressed="false">LC → Gafas (0→12 mm)</button>
+          <button type="button" class="oph-tab" data-vd-dir="custom" aria-pressed="false">Personalizada</button>
+        </div>
+
+        <div class="calc-form" style="margin-top:0.85rem;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="vd-dold" class="field-label">Distancia original d₁ (mm)</label>
+              <input id="vd-dold" type="text" inputmode="decimal" class="field-input" value="12">
+            </div>
+            <div class="field-group">
+              <label for="vd-dnew" class="field-label">Nueva distancia d₂ (mm)</label>
+              <input id="vd-dnew" type="text" inputmode="decimal" class="field-input" value="0">
+            </div>
+          </div>
+
+          <div class="oph-three-col">
+            <div class="field-group">
+              <label for="vd-sph" class="field-label">Esfera (D)</label>
+              <input id="vd-sph" type="text" inputmode="decimal" class="field-input" value="-8.00">
+            </div>
+            <div class="field-group">
+              <label for="vd-cyl" class="field-label">Cilindro (opc.)</label>
+              <input id="vd-cyl" type="text" inputmode="decimal" class="field-input" value="-2.00">
+            </div>
+            <div class="field-group">
+              <label for="vd-axis" class="field-label">Eje (°)</label>
+              <input id="vd-axis" type="text" inputmode="numeric" class="field-input" value="180">
+            </div>
+          </div>
+          <p id="vd-error" class="field-message field-message--error" role="alert" hidden></p>
+
+          <div class="presets">
+            <span class="presets__label">Ejemplos:</span>
+            <button type="button" class="preset-btn" data-vd-preset="-6.50,0,180">−6,50 esf</button>
+            <button type="button" class="preset-btn" data-vd-preset="-9.00,-2.00,180">−9,00 −2,00 × 180</button>
+            <button type="button" class="preset-btn" data-vd-preset="6.00,0,180">+6,00 esf</button>
+            <button type="button" class="preset-btn" data-vd-preset="12.00,0,180">+12,00 esf</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head"><span class="result-card__label">Potencia exacta compensada</span></div>
+            <div id="vd-out-exact" class="oph-rx-display">—</div>
+          </div>
+
+          <div class="oph-metrics-grid">
+            <div class="oph-metric"><span class="oph-metric__label">Redondeo comercial (0,25 D)</span><span id="vd-out-rounded" class="oph-metric__val" style="font-size:0.98rem;">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Cambio en esfera</span><span id="vd-out-diff" class="oph-metric__val">—</span></div>
+          </div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Fórmula por meridianos · F₂ = F₁ / (1 − d × F₁)</div>
+            <div id="vd-formula" class="formula-box__calc">—</div>
+          </div>
+
+          <p id="vd-note" class="clinical-note"></p>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copiar resultado</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>¿Por qué importa la distancia al vértice?</h2>
+        <p>Las gafas suelen situarse a ~12 mm del ápex corneal, mientras que una lente de contacto apoya directamente sobre la córnea (<code>d = 0 mm</code>). En potencias ≥ ±4,00 D, el desplazamiento cambia el poder efectivo en el plano corneal:</p>
+        <ul class="oph-steps-compact">
+          <li><strong>Miopía alta (−):</strong> la lente de contacto necesita <em>menos</em> poder negativo (ej. −10,00 D en gafas ≈ −8,93 D en LC).</li>
+          <li><strong>Hipermetropía alta (+):</strong> la lente de contacto necesita <em>más</em> poder positivo (ej. +10,00 D en gafas ≈ +11,36 D en LC).</li>
+          <li><strong>Astigmatismo:</strong> se aplica la ecuación de distancia al vértice por separado a ambos meridianos principales (<code>Esf</code> y <code>Esf + Cil</code>) y luego se reconstruye el cilindro.</li>
+        </ul>
+      </section>
+      <aside class="disclaimer">
+        <strong>Aviso educativo:</strong> Resultado óptico teórico. Confirmar siempre la potencia final con sobrerrefracción clínica sobre el ojo.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/#oftalmologia" class="btn btn--secondary">← Volver al catálogo de Oftalmología</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Calculadoras de fisiología y oftalmología con fines educativos. No reemplazan la evaluación ni el criterio profesional.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="/#oftalmologia">Oftalmología</a>
+          <a href="/#pediatria">Pediatría</a>
+          <a href="/#medio-interno">Medio Interno</a>
+          <a href="/#clinica">Clínica Médica</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-optics.js" defer></script>
+</body>
+</html>

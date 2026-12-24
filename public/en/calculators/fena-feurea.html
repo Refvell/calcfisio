@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FENa &amp; FEUrea Calculator (Acute Kidney Injury) | CalcFisio</title>
+  <meta name="description" content="Calculate Fractional Excretion of Sodium (FENa) and Urea (FEUrea) to help differentiate prerenal AKI from ATN, including patients on diuretics.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/fena-feurea">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/fena-feurea">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="FENa &amp; FEUrea Calculator (Acute Kidney Injury) | CalcFisio">
+  <meta property="og:description" content="Calculate Fractional Excretion of Sodium (FENa) and Urea (FEUrea) to help differentiate prerenal AKI from ATN, including patients on diuretics.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/fena-feurea">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "FENa & FEUrea Calculator",
+  "url": "https://calcfisio.com/en/calculators/fena-feurea",
+  "inLanguage": "en",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Internal Medicine"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine" aria-current="page">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/excrecion-fraccional-sodio-fena.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#internal-medicine">Internal Medicine</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">FENa &amp; FEUrea</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">FENa &amp; FEUrea Calculator</h1>
+      <p class="page-header__lead">Help distinguish prerenal azotemia from intrinsic ATN, with optional FEUrea for patients taking diuretics.</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="FENa and FEUrea calculator">
+      <div class="panel">
+        <h2 class="panel__title">Plasma &amp; urine labs</h2>
+        <p class="panel__subtitle">Optional urea/BUN unlocks FEUrea (useful on diuretics).</p>
+
+        <div class="preset-bar" role="group" aria-label="Examples">
+          <span class="preset-bar__label">Examples</span>
+          <button type="button" class="preset-btn" data-fena-preset data-pna="140" data-una="12" data-pcr="2.0" data-ucr="180" data-purea="110" data-uurea="1600">Prerenal</button>
+          <button type="button" class="preset-btn" data-fena-preset data-pna="136" data-una="65" data-pcr="3.2" data-ucr="40" data-purea="90" data-uurea="750">ATN</button>
+          <button type="button" class="preset-btn" data-fena-preset data-pna="138" data-una="48" data-pcr="2.0" data-ucr="26" data-purea="110" data-uurea="340">On diuretics</button>
+        </div>
+
+        <form id="fena-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="fena-pna" class="field-label">Serum Na⁺</label>
+              <input id="fena-pna" type="text" inputmode="decimal" class="field-input" value="140">
+              <p class="field-hint">mEq/L</p>
+            </div>
+            <div class="field-group">
+              <label for="fena-una" class="field-label">Urine Na⁺</label>
+              <input id="fena-una" type="text" inputmode="decimal" class="field-input" value="12">
+              <p class="field-hint">mEq/L</p>
+            </div>
+          </div>
+
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="fena-pcr" class="field-label">Serum Cr</label>
+              <div class="input-unit-row">
+                <input id="fena-pcr" type="text" inputmode="decimal" class="field-input" value="2.0">
+                <select id="fena-pcr-unit" class="field-unit-select"><option value="mg_dl" selected>mg/dL</option><option value="umol_l">µmol/L</option></select>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="fena-ucr" class="field-label">Urine Cr</label>
+              <div class="input-unit-row">
+                <input id="fena-ucr" type="text" inputmode="decimal" class="field-input" value="180">
+                <select id="fena-ucr-unit" class="field-unit-select"><option value="mg_dl" selected>mg/dL</option><option value="mmol_l">mmol/L</option></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-group" style="border-top:1px solid var(--border);padding-top:0.85rem;">
+            <div class="field-header">
+              <span class="field-label">FEUrea (optional)</span>
+              <div style="display:flex;gap:0.35rem;">
+                <select id="fena-urea-type" class="ped-select-compact"><option value="urea" selected>Urea</option><option value="bun">BUN</option></select>
+                <select id="fena-urea-unit" class="ped-select-compact"><option value="mg_dl" selected>mg/dL</option><option value="mmol_l">mmol/L</option></select>
+              </div>
+            </div>
+            <div class="oph-two-col">
+              <div>
+                <label for="fena-purea" class="field-hint">Serum Urea/BUN</label>
+                <input id="fena-purea" type="text" inputmode="decimal" class="field-input" value="110" placeholder="—">
+              </div>
+              <div>
+                <label for="fena-uurea" class="field-hint">Urine Urea/BUN</label>
+                <input id="fena-uurea" type="text" inputmode="decimal" class="field-input" value="1600" placeholder="—">
+              </div>
+            </div>
+          </div>
+          <p id="fena-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="result-primary">
+          <div class="result-label">Fractional Excretion of Sodium (FENa)</div>
+          <div class="result-value-row">
+            <span id="fena-value" class="result-value">—</span>
+            <span class="result-unit">%</span>
+          </div>
+          <span id="fena-badge" class="status-badge"></span>
+          <p id="fena-desc" class="field-hint" style="margin-top:0.65rem;"></p>
+        </div>
+
+        <div class="oph-metric" style="margin-top:1rem;">
+          <span class="oph-metric__label">Fractional Excretion of Urea (FEUrea)</span>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-top:0.2rem;">
+            <span id="feurea-value" class="oph-metric__val">—</span>
+            <span id="feurea-badge" class="status-badge"></span>
+          </div>
+          <p id="feurea-desc" class="oph-metric__hint" style="margin-top:0.35rem;"></p>
+        </div>
+
+        <div class="formula-box" style="margin-top:1rem;">
+          <div class="formula-box__label">Formula</div>
+          <code id="fena-formula-live" class="formula-box__code"></code>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="fena-copy" class="btn btn--secondary" data-copy-label>Copy result</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>Formulas</h2>
+        <p><code>FENa (%) = [(UNa × PCr) / (PNa × UCr)] × 100</code> · <code>FEUrea (%) = [(UUrea × PCr) / (PUrea × UCr)] × 100</code></p>
+        <p>FENa &lt; 1% favors prerenal AKI; &gt; 2% favors ATN or diuretic use. <strong>FEUrea ≤ 35%</strong> remains useful when loop or thiazide diuretics confound FENa.</p>
+      
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool. Always correlate with urine microscopy, volume status, and full clinical evaluation.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#internal-medicine" class="btn btn--secondary">← Back to Internal Medicine</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational calculators for ophthalmology, pediatrics, internal milieu, and internal medicine. They do not replace clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/clinica-medica.js" defer></script>
+</body>
+</html>

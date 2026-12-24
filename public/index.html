@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalcFisio — Calculadoras por especialidad médica: Oftalmología, Pediatría, Medio Interno y Clínica</title>
+  <meta name="description" content="21 calculadoras médicas en español e inglés por especialidad: Oftalmología (8), Pediatría (2), Medio Interno (4) y Clínica Médica (7, incluyendo Hidroxicloroquina).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="CalcFisio — Calculadoras médicas por especialidad">
+  <meta property="og:description" content="Oftalmología, Pediatría (percentiles OMS), Medio Interno y Clínica Médica con fórmulas explícitas y gráficos interactivos.">
+  <meta property="og:url" content="https://calcfisio.com/">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC: aplica modo claro u oscuro antes del primer render -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/",
+    "inLanguage": "es",
+    "description": "Calculadoras médicas organizadas por especialidad: Oftalmología, Pediatría, Medio Interno y Clínica Médica."
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio, inicio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Especialidades médicas">
+          <ul class="nav-links">
+            <li><a href="#oftalmologia">Oftalmología</a></li>
+            <li><a href="#pediatria">Pediatría</a></li>
+            <li><a href="#medio-interno">Medio Interno</a></li>
+            <li><a href="#clinica">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__title">Calculadoras médicas por especialidad</h1>
+      <p class="hero__subtitle">
+        Herramientas rápidas en español e inglés separadas por especialidad médica: Oftalmología, Pediatría, Medio Interno y Clínica Médica, con fórmulas explícitas y gráficos interactivos.
+      </p>
+
+      <div class="search-box" role="search">
+        <label for="calc-search" class="sr-only">Buscar calculadora por nombre, especialidad o tema</label>
+        <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input
+          id="calc-search"
+          type="search"
+          class="search-box__input"
+          placeholder="Buscar (ej. percentiles, PAM, CKD-EPI, glaucoma, osmolaridad)..."
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <div class="search-box__actions">
+          <button type="button" id="search-clear" class="search-box__clear" aria-label="Limpiar búsqueda" hidden>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+          <kbd class="search-box__kbd" aria-hidden="true">/</kbd>
+        </div>
+      </div>
+
+      <div class="category-pills" role="group" aria-label="Filtrar por especialidad médica">
+        <button type="button" class="category-pill" data-filter="todas" aria-pressed="true">Todas</button>
+        <button type="button" class="category-pill" data-filter="oftalmologia" aria-pressed="false">Oftalmología</button>
+        <button type="button" class="category-pill" data-filter="pediatria" aria-pressed="false">Pediatría</button>
+        <button type="button" class="category-pill" data-filter="medio-interno" aria-pressed="false">Medio Interno</button>
+        <button type="button" class="category-pill" data-filter="clinica" aria-pressed="false">Clínica Médica</button>
+      </div>
+
+      <p id="search-status" class="search-status" aria-live="polite"></p>
+    </section>
+
+    <!-- ADSENSE: Banner horizontal inicio (opcional) -->
+    <div class="container">
+      <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+        <!--
+        <span class="ad-slot__label">Publicidad</span>
+        <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+          data-ad-slot="YYYYYYYYYY"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+      </div>
+    </div>
+
+    <div class="container catalog">
+      <div id="empty-state" class="empty-state" hidden>
+        <h2 class="empty-state__title">No encontramos calculadoras con ese criterio</h2>
+        <p class="empty-state__desc">Probá con «percentiles», «pediatría», «PAM», «CKD-EPI», «glaucoma» u «osmolaridad», o restablecé los filtros.</p>
+        <button type="button" id="empty-reset" class="btn btn--secondary">Restablecer filtros</button>
+      </div>
+
+      <!-- Especialidad 1: Oftalmología (8 disponibles, unificada) -->
+      <section id="oftalmologia" class="category-section" aria-labelledby="cat-oftalmologia">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--oph">Especialidad</span>
+              <h2 id="cat-oftalmologia" class="category-header__title">Oftalmología</h2>
+            </div>
+            <p class="category-header__desc">Óptica y refracción, glaucoma, córnea, superficie ocular (OSDI) y visión cromática.</p>
+          </div>
+          <span class="category-header__meta">8 calculadoras</span>
+        </div>
+
+        <div class="cards-grid">
+          <a href="/calculadoras/conversor-agudeza-visual.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Conversor de Agudeza Visual" data-keywords="agudeza visual decimas 9/10 8/10 10/10 snellen 20/20 6/6 decimal logmar jaeger etdrs optometria oftalmologia lectura mar">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">Décimas · 20/20 ↔ LogMAR</span></div>
+            <h3 class="calc-card__title">Conversor de Agudeza Visual</h3>
+            <p class="calc-card__desc">Equivalencia instantánea entre Décimas (9/10, 10/10), Snellen (pies y metros), Decimal, LogMAR, Jaeger y ETDRS.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/transposicion-cilindros.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Transposición de Cilindros y Equivalente Esférico" data-keywords="transposicion cilindro positivo negativo equivalente esferico astigmatismo eje cruz optica receta lentes optometria">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">EE = Esf + Cil/2</span></div>
+            <h3 class="calc-card__title">Transposición de Cilindros</h3>
+            <p class="calc-card__desc">Convierte entre cilindro + y − paso a paso, calcula el equivalente esférico y grafica la cruz óptica.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/distancia-vertice.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Conversión de Distancia al Vértice" data-keywords="distancia vertice vertex lentes contacto gafas miopia hipermetropia alta dioptrias 12mm optometria">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">F / (1 − d·F)</span></div>
+            <h3 class="calc-card__title">Distancia al Vértice</h3>
+            <p class="calc-card__desc">Compensa graduaciones altas (±4,00 D o más) entre gafas y lentes de contacto en ambos meridianos.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/pio-corregida-paquimetria.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Ajuste de PIO por Paquimetría (CCT)" data-keywords="pio presion intraocular paquimetria cct ehlers dresdner kohlhaas doughty cornea goldmann glaucoma">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">Ehlers · Dresdner</span></div>
+            <h3 class="calc-card__title">PIO por Paquimetría (CCT)</h3>
+            <p class="calc-card__desc">Compara la presión intraocular ajustada con Dresdner/Kohlhaas, Ehlers y Doughty &amp; Zaman.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/estadificacion-glaucoma-hpa.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Estadificación de Glaucoma (Hodapp-Parrish-Anderson)" data-keywords="glaucoma estadificacion hpa hodapp parrish anderson campo visual campimetria md psd 24-2 30-2">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">HPA 24-2 / 30-2</span></div>
+            <h3 class="calc-card__title">Glaucoma (Hodapp-Parrish-Anderson)</h3>
+            <p class="calc-card__desc">Clasifica daño leve, moderado o avanzado según MD, puntos del patrón y 5° centrales.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/descenso-corticoides-topicos.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Esquema de Descenso de Corticoides Tópicos" data-keywords="corticoides topicos descenso taper gotas colirio prednisolona dexametasona loteprednol calendario imprimir">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">Calendario imprimible</span></div>
+            <h3 class="calc-card__title">Descenso de Corticoides Tópicos</h3>
+            <p class="calc-card__desc">Genera el calendario exacto de gotas por fechas (c/6 hs, c/8 hs, c/12 hs…) listo para imprimir o copiar.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/cuestionario-ojo-seco-osdi.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Cuestionario de Ojo Seco (OSDI)" data-keywords="ojo seco osdi cuestionario test lagrima sintomas severidad superficie ocular">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">(Suma × 25) / N</span></div>
+            <h3 class="calc-card__title">Cuestionario de Ojo Seco (OSDI)</h3>
+            <p class="calc-card__desc">12 preguntas interactivas con exclusión automática de N/A, barras por subescala y severidad.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/prueba-farnsworth-d15.html" class="calc-card" data-calc-card data-status="live" data-category="oftalmologia" data-category-label="Oftalmología" data-title="Prueba de Farnsworth D-15" data-keywords="farnsworth d-15 d15 lanthony desaturado daltonismo vision cromatica color protan deutan tritan grafico polar vingrys c-index s-index tes oftalmologia neurofisiologia conos">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">D-15 · C / S-index</span></div>
+            <h3 class="calc-card__title">Prueba de Farnsworth D-15</h3>
+            <p class="calc-card__desc">Genera el gráfico polar SVG con ejes Protán, Deután y Tritán y calcula ángulo, C-index, S-index y TES (Farnsworth y Lanthony).</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Especialidad 2: Pediatría (2 disponibles, 2 próximamente) -->
+      <section id="pediatria" class="category-section" aria-labelledby="cat-pediatria">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--ped">Especialidad</span>
+              <h2 id="cat-pediatria" class="category-header__title">Pediatría</h2>
+            </div>
+            <p class="category-header__desc">Crecimiento infantil (estándares OMS 2006 y 2007), percentiles, puntajes Z y dosis pediátricas simplificadas.</p>
+          </div>
+          <span class="category-header__meta">4 calculadoras</span>
+        </div>
+
+        <div class="cards-grid">
+          <a href="/calculadoras/percentiles-pediatricos-oms.html" class="calc-card" data-calc-card data-status="live" data-category="pediatria" data-category-label="Pediatría Crecimiento" data-title="Percentiles Pediátricos (OMS)" data-keywords="pediatria percentiles oms who z-score puntaje z crecimiento peso talla longitud imc perimetro cefalico curvas infantil niño niña bebe">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">OMS 0–19 años · −/+</span></div>
+            <h3 class="calc-card__title">Percentiles Pediátricos (OMS)</h3>
+            <p class="calc-card__desc">Peso/Edad, Talla/Edad, IMC/Edad, P. Cefálico y Peso/Talla con botones −/+ de un clic y curvas SVG oficiales OMS.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/dosis-pediatrica-peso.html" class="calc-card" data-calc-card data-status="live" data-category="pediatria" data-category-label="Pediatría Dosis" data-title="Dosis Pediátrica Simplificada" data-keywords="pediatria dosis peso edad talla mg/kg jarabe suspension gotas amoxicilina clavulanico ibuprofeno paracetamol azitromicina cefalexina prednisona frascos">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">Peso / Edad / Talla</span></div>
+            <h3 class="calc-card__title">Dosis Pediátrica Simplificada</h3>
+            <p class="calc-card__desc">Ingresá solo peso, edad o talla para ver mL mínimo, recomendado y máximo por toma, cada cuántas horas y por cuántos días.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="pediatria" data-category-label="Pediatría" data-title="Presión Arterial Pediátrica" data-keywords="pediatria presion arterial tension percentiles aap 2017 talla edad hipertension infantil">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Próximamente</span><span class="calc-card__formula-hint">AAP · Edad + Talla</span></div>
+            <h3 class="calc-card__title">Presión Arterial Pediátrica</h3>
+            <p class="calc-card__desc">Percentiles de PAS y PAD ajustados por sexo, edad y percentil de talla.</p>
+            <div class="calc-card__footer"><span>En preparación</span></div>
+          </article>
+
+          <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="pediatria" data-category-label="Pediatría" data-title="Superficie Corporal Pediátrica (SC)" data-keywords="pediatria superficie corporal bsa mosteller haycock dubois hidratacion holliday segar">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Próximamente</span><span class="calc-card__formula-hint">Mosteller / Haycock</span></div>
+            <h3 class="calc-card__title">Superficie Corporal Pediátrica</h3>
+            <p class="calc-card__desc">Estimación de superficie corporal (m²) y requerimientos basales de líquidos.</p>
+            <div class="calc-card__footer"><span>En preparación</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Especialidad 3: Medio Interno (4 disponibles) -->
+      <section id="medio-interno" class="category-section" aria-labelledby="cat-medio-interno">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--med">Especialidad</span>
+              <h2 id="cat-medio-interno" class="category-header__title">Medio Interno</h2>
+            </div>
+            <p class="category-header__desc">Equilibrio hidroelectrolítico, osmolaridad, tonicidad y trastornos ácido-base.</p>
+          </div>
+          <span class="category-header__meta">4 calculadoras</span>
+        </div>
+
+        <div class="cards-grid">
+          <a href="/calculadora-osmolaridad-plasmatica/" class="calc-card" data-calc-card data-status="live" data-category="medio-interno" data-category-label="Medio Interno" data-title="Osmolaridad Plasmática" data-keywords="osmolaridad osmolalidad tonicidad sodio na glucosa glucemia urea bun agua medio interno hiperosmolar hipoosmolar efectivo total">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">2×Na⁺ + Glu + Urea</span></div>
+            <h3 class="calc-card__title">Osmolaridad Plasmática</h3>
+            <p class="calc-card__desc">Calcula osmolaridad total y efectiva (tonicidad) usando sodio, glucosa y urea o BUN con conversión de unidades.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/anion-gap.html" class="calc-card" data-calc-card data-status="live" data-category="medio-interno" data-category-label="Medio Interno Ácido-Base" data-title="Anion Gap (Brecha Aniónica)" data-keywords="anion gap brecha anionica acidosis metabolica sodio cloro bicarbonato hco3 albumina figge delta acido base mixta">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">Figge · Delta-Delta</span></div>
+            <h3 class="calc-card__title">Anion Gap (Brecha Aniónica)</h3>
+            <p class="calc-card__desc">Brecha aniónica sérica con corrección de Figge por albúmina y relación Delta-Delta para acidosis mixtas.</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/sodio-corregido-glucemia.html" class="calc-card" data-calc-card data-status="live" data-category="medio-interno" data-category-label="Medio Interno" data-title="Sodio Corregido por Glucemia" data-keywords="sodio corregido hiponatremia hiperglucemia glucemia katz hillier pseudohiponatremia cad ehh">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">Katz · Hillier</span></div>
+            <h3 class="calc-card__title">Sodio Corregido por Glucemia</h3>
+            <p class="calc-card__desc">Estima la natremia real frente a hiperglucemia comparando los factores de Katz (1,6) y Hillier (2,4).</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/calculadoras/deficit-agua-libre.html" class="calc-card" data-calc-card data-status="live" data-category="medio-interno" data-category-label="Medio Interno" data-title="Déficit de Agua Libre" data-keywords="deficit agua libre hipernatremia sodio reposicion agua corporal total act">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">ACT × (Na/Obj − 1)</span></div>
+            <h3 class="calc-card__title">Déficit de Agua Libre</h3>
+            <p class="calc-card__desc">Estima el volumen de reposición en hipernatremia según ACT y el ritmo seguro orientativo (≤10 mEq/L/24 h).</p>
+            <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Especialidad 4: Clínica Médica (7 disponibles, 3 próximamente) -->
+      <section id="clinica" class="category-section" aria-labelledby="cat-clinica">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--clin">Especialidad</span>
+              <h2 id="cat-clinica" class="category-header__title">Clínica Médica</h2>
+            </div>
+            <p class="category-header__desc">Cardiología y hemodinamia, nefrología y función renal, farmacología clínica y conversores rápidos de laboratorio.</p>
+          </div>
+          <span class="category-header__meta">10 calculadoras</span>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Cardiología y hemodinamia</h3>
+          <div class="cards-grid">
+            <a href="/calculadoras/presion-arterial-media.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Cardiología" data-title="Presión Arterial Media (PAM)" data-keywords="clinica pam map presion arterial media sistolica diastolica perfusion hemodinamia tension pulso razminia">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">(PAS + 2×PAD) / 3</span></div>
+              <h3 class="calc-card__title">Presión Arterial Media (PAM)</h3>
+              <p class="calc-card__desc">Calcula la presión de perfusión tisular media, la presión de pulso y el ajuste por FC (Razminia).</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/calculadoras/gasto-cardiaco.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Cardiología" data-title="Gasto Cardíaco e Índice Cardíaco" data-keywords="gasto cardiaco indice cardiaco volumen sistolico frecuencia cardiaca hemodinamia rvs svr mosteller">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">VS × FC · IC · RVS</span></div>
+              <h3 class="calc-card__title">Gasto e Índice Cardíaco</h3>
+              <p class="calc-card__desc">Calcula GC, índice cardíaco (Mosteller) y resistencia vascular sistémica (RVS) opcional con PAM y PVC.</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/calculadoras/intervalo-qtc.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Cardiología" data-title="Intervalo QT Corregido (QTc)" data-keywords="qtc intervalo qt corregido bazett fridericia framingham hodges ecg electrocardiograma arritmia torsades">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">4 fórmulas ECG</span></div>
+              <h3 class="calc-card__title">Intervalo QT Corregido (QTc)</h3>
+              <p class="calc-card__desc">Compara Bazett, Fridericia, Framingham y Hodges desde FC o RR con alerta en taquicardia/bradicardia.</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Nefrología y función renal</h3>
+          <div class="cards-grid">
+            <a href="/calculadoras/filtrado-glomerular-ckd-epi.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Nefrología Renal" data-title="Tasa de Filtración Glomerular (CKD-EPI 2021)" data-keywords="clinica tfg gfr egfr filtrado glomerular ckd-epi 2021 creatinina riñon rinon funcion renal kdigo">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">CKD-EPI 2021</span></div>
+              <h3 class="calc-card__title">TFG (CKD-EPI 2021)</h3>
+              <p class="calc-card__desc">Estimación sin factor racial en mg/dL o µmol/L con clasificación automática por estadios KDIGO G1–G5.</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/calculadoras/clearance-creatinina-cockcroft-gault.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Nefrología Renal" data-title="Clearance de Creatinina (Cockcroft-Gault)" data-keywords="clearance depuracion creatinina cockcroft gault riñon rinon nefrologia peso ideal ajustado devine obesidad">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">ABW · IBW · AjBW</span></div>
+              <h3 class="calc-card__title">Clearance de Creatinina</h3>
+              <p class="calc-card__desc">Cockcroft-Gault comparando peso real, peso ideal (Devine) y peso ajustado en obesidad.</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/calculadoras/excrecion-fraccional-sodio-fena.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Nefrología Renal" data-title="Excreción Fraccional de Sodio (FENa y FEUrea)" data-keywords="fena feurea excrecion fraccional sodio urea injuria renal aguda prerenal nta diureticos furosemida nefrologia">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">FENa · FEUrea</span></div>
+              <h3 class="calc-card__title">FENa y FEUrea</h3>
+              <p class="calc-card__desc">Diferencia causas prerrenales de NTA en injuria renal aguda, con FEUrea útil bajo diuréticos.</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Farmacología clínica</h3>
+          <div class="cards-grid">
+            <a href="/calculadoras/dosis-hidroxicloroquina.html" class="calc-card" data-calc-card data-status="live" data-category="clinica" data-category-label="Clínica Médica Farmacología" data-title="Dosis de Hidroxicloroquina (AAO 2016)" data-keywords="hidroxicloroquina plaquenil hcq clinica medica reumatologia toxicidad peso real ideal devine aao 2016 dosis semanal 200mg">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Disponible</span><span class="calc-card__formula-hint">≤ 5,0 mg/kg/d</span></div>
+              <h3 class="calc-card__title">Dosis de Hidroxicloroquina</h3>
+              <p class="calc-card__desc">Compara peso real (AAO 2016) vs peso ideal Devine (2011) y sugiere esquema semanal de 200 mg.</p>
+              <div class="calc-card__footer"><span>Abrir calculadora</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Conversores de laboratorio</h3>
+          <div class="cards-grid">
+            <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="clinica" data-category-label="Clínica Médica Conversores" data-title="Conversor Urea ↔ BUN" data-keywords="conversor urea bun nitrogeno ureico mg/dl mmol/l laboratorio factor 2.14">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Próximamente</span><span class="calc-card__formula-hint">Urea ≈ BUN × 2,14</span></div>
+              <h3 class="calc-card__title">Conversor Urea ↔ BUN</h3>
+              <p class="calc-card__desc">Equivalencia inmediata entre urea sérica y nitrógeno ureico en mg/dL y mmol/L.</p>
+              <div class="calc-card__footer"><span>En preparación</span></div>
+            </article>
+
+            <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="clinica" data-category-label="Clínica Médica Conversores" data-title="Conversor de Glucosa (mg/dL ↔ mmol/L)" data-keywords="conversor glucosa glucemia mg/dl mmol/l factor 18 diabetes laboratorio">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Próximamente</span><span class="calc-card__formula-hint">Factor 18</span></div>
+              <h3 class="calc-card__title">Conversor de Glucosa</h3>
+              <p class="calc-card__desc">Transforma valores de glucemia entre unidades convencionales (mg/dL) y SI (mmol/L).</p>
+              <div class="calc-card__footer"><span>En preparación</span></div>
+            </article>
+
+            <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="clinica" data-category-label="Clínica Médica Conversores" data-title="Conversor de Presión (mmHg ↔ kPa ↔ cmH₂O)" data-keywords="conversor presion mmhg kpa cmh2o gases arteriales ventilacion respiratorio">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Próximamente</span><span class="calc-card__formula-hint">mmHg · kPa · cmH₂O</span></div>
+              <h3 class="calc-card__title">Conversor de Presión</h3>
+              <p class="calc-card__desc">Útil para fisiología respiratoria, gases en sangre y lectura de literatura internacional.</p>
+              <div class="calc-card__footer"><span>En preparación</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Herramientas con fines educativos y de repaso académico. No reemplazan el criterio ni la evaluación de un profesional de la salud.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="#oftalmologia">Oftalmología</a>
+          <a href="#pediatria">Pediatría</a>
+          <a href="#medio-interno">Medio Interno</a>
+          <a href="#clinica">Clínica Médica</a>
+          <a href="/en/" hreflang="en" lang="en">English</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/search.js" defer></script>
+</body>
+</html>

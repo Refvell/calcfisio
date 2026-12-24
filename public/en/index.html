@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalcFisio — Medical Calculators by Specialty: Ophthalmology, Pediatrics, Internal Milieu &amp; Medicine</title>
+  <meta name="description" content="21 bilingual medical calculators by specialty: Ophthalmology (8), Pediatrics (2), Internal Milieu (4), and Internal Medicine (7, including Hydroxychloroquine).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="CalcFisio — Medical Calculators by Specialty">
+  <meta property="og:description" content="Ophthalmology, Pediatrics (WHO percentiles), Internal Milieu, and Internal Medicine calculators with explicit formulas and SVG charts.">
+  <meta property="og:url" content="https://calcfisio.com/en/">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (future) -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/",
+    "inLanguage": "en",
+    "description": "Medical calculators organized by specialty: Ophthalmology, Pediatrics, Internal Milieu, and Internal Medicine."
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio home">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="#ophthalmology">Ophthalmology</a></li>
+            <li><a href="#pediatrics">Pediatrics</a></li>
+            <li><a href="#internal-milieu">Internal Milieu</a></li>
+            <li><a href="#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__title">Medical calculators by specialty</h1>
+      <p class="hero__subtitle">
+        Fast browser calculations in English and Spanish separated into Ophthalmology, Pediatrics, Internal Milieu, and Internal Medicine with explicit formulas and interactive charts.
+      </p>
+
+      <div class="search-box" role="search">
+        <label for="calc-search" class="sr-only">Search calculators by name, specialty, or topic</label>
+        <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input
+          id="calc-search"
+          type="search"
+          class="search-box__input"
+          placeholder="Search (e.g., percentiles, MAP, CKD-EPI, glaucoma, osmolarity)..."
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <div class="search-box__actions">
+          <button type="button" id="search-clear" class="search-box__clear" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+          <kbd class="search-box__kbd" aria-hidden="true">/</kbd>
+        </div>
+      </div>
+
+      <div class="category-pills" role="group" aria-label="Filter by medical specialty">
+        <button type="button" class="category-pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="category-pill" data-filter="ophthalmology" aria-pressed="false">Ophthalmology</button>
+        <button type="button" class="category-pill" data-filter="pediatrics" aria-pressed="false">Pediatrics</button>
+        <button type="button" class="category-pill" data-filter="internal-milieu" aria-pressed="false">Internal Milieu</button>
+        <button type="button" class="category-pill" data-filter="internal-medicine" aria-pressed="false">Internal Medicine</button>
+      </div>
+
+      <p id="search-status" class="search-status" aria-live="polite"></p>
+    </section>
+
+    <div class="container">
+      <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+        <!--
+        <span class="ad-slot__label">Ad</span>
+        <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+          data-ad-slot="YYYYYYYYYY"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+      </div>
+    </div>
+
+    <div class="container catalog">
+      <div id="empty-state" class="empty-state" hidden>
+        <h2 class="empty-state__title">No calculators match your search</h2>
+        <p class="empty-state__desc">Try "percentiles", "pediatrics", "MAP", "CKD-EPI", "glaucoma", "osmolarity", or reset the filters.</p>
+        <button type="button" id="empty-reset" class="btn btn--secondary">Reset filters</button>
+      </div>
+
+      <!-- Specialty 1: Ophthalmology (8 live, unified) -->
+      <section id="ophthalmology" class="category-section" aria-labelledby="cat-ophthalmology">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--oph">Specialty</span>
+              <h2 id="cat-ophthalmology" class="category-header__title">Ophthalmology</h2>
+            </div>
+            <p class="category-header__desc">Optics &amp; refraction, glaucoma, cornea, ocular surface (OSDI), and color vision.</p>
+          </div>
+          <span class="category-header__meta">8 calculators</span>
+        </div>
+
+        <div class="cards-grid">
+          <a href="/en/calculators/visual-acuity-converter.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="Visual Acuity Converter" data-keywords="visual acuity tenths 9/10 8/10 10/10 decimas snellen 20/20 6/6 decimal logmar jaeger etdrs optometry ophthalmology mar reading">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">Tenths · 20/20 ↔ LogMAR</span></div>
+            <h3 class="calc-card__title">Visual Acuity Converter</h3>
+            <p class="calc-card__desc">Instant conversion across Tenths (9/10, 10/10), Snellen (ft &amp; m), Decimal, LogMAR, Jaeger, and ETDRS letters.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/cylinder-transposition.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="Cylinder Transposition &amp; Spherical Equivalent" data-keywords="cylinder transposition plus minus spherical equivalent astigmatism axis optical cross prescription">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">SE = Sph + Cyl/2</span></div>
+            <h3 class="calc-card__title">Cylinder Transposition</h3>
+            <p class="calc-card__desc">Transpose between + and − cylinder step by step, compute spherical equivalent, and draw the optical cross.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/vertex-distance.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="Vertex Distance Conversion" data-keywords="vertex distance glasses contact lens myopia hyperopia high prescription 12mm optometry">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">F / (1 − d·F)</span></div>
+            <h3 class="calc-card__title">Vertex Distance</h3>
+            <p class="calc-card__desc">Compensate high prescriptions (±4.00 D or higher) between spectacles and contact lenses on both meridians.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/cct-adjusted-iop.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="CCT-Adjusted IOP" data-keywords="iop intraocular pressure pachymetry cct ehlers dresdner kohlhaas doughty cornea goldmann glaucoma">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">Ehlers · Dresdner</span></div>
+            <h3 class="calc-card__title">CCT-Adjusted IOP</h3>
+            <p class="calc-card__desc">Compare pachymetry-adjusted intraocular pressure using Dresdner/Kohlhaas, Ehlers, and Doughty.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/glaucoma-staging-hpa.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="Glaucoma Staging (Hodapp-Parrish-Anderson)" data-keywords="glaucoma staging hpa hodapp parrish anderson visual field perimetry md psd 24-2 30-2">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">HPA 24-2 / 30-2</span></div>
+            <h3 class="calc-card__title">Glaucoma Staging (HPA)</h3>
+            <p class="calc-card__desc">Classify Early, Moderate, or Severe visual field loss from MD, pattern deviation points, and central 5°.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/steroid-taper-schedule.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="Topical Steroid Taper Schedule" data-keywords="steroid taper corticosteroid drops prednisolone dexamethasone loteprednol calendar printable handout">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">Printable calendar</span></div>
+            <h3 class="calc-card__title">Steroid Taper Schedule</h3>
+            <p class="calc-card__desc">Build a dated drop taper calendar with estimated 5 mL bottle count ready to print or copy.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/osdi-dry-eye-questionnaire.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="OSDI Dry Eye Questionnaire" data-keywords="dry eye osdi questionnaire ocular surface disease index symptoms severity tear">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">(Sum × 25) / N</span></div>
+            <h3 class="calc-card__title">OSDI Dry Eye Questionnaire</h3>
+            <p class="calc-card__desc">Interactive 12-item questionnaire with automatic N/A exclusion, subscale bars, and severity tier.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/farnsworth-d15-test.html" class="calc-card" data-calc-card data-status="live" data-category="ophthalmology" data-category-label="Ophthalmology" data-title="Farnsworth D-15 Test" data-keywords="farnsworth d-15 d15 lanthony desaturated color vision protan deutan tritan polar chart vingrys c-index s-index tes cones">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">D-15 · C / S-index</span></div>
+            <h3 class="calc-card__title">Farnsworth D-15 Test</h3>
+            <p class="calc-card__desc">Generates the SVG polar chart with Protan, Deutan, and Tritan axes plus confusion angle, C-index, S-index, and TES.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Specialty 2: Pediatrics (2 live, 2 coming soon) -->
+      <section id="pediatrics" class="category-section" aria-labelledby="cat-pediatrics">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--ped">Specialty</span>
+              <h2 id="cat-pediatrics" class="category-header__title">Pediatrics</h2>
+            </div>
+            <p class="category-header__desc">Child growth standards (WHO 2006 &amp; 2007), percentiles, Z-scores, and simplified pediatric dosing.</p>
+          </div>
+          <span class="category-header__meta">4 calculators</span>
+        </div>
+
+        <div class="cards-grid">
+          <a href="/en/calculators/who-pediatric-growth-percentiles.html" class="calc-card" data-calc-card data-status="live" data-category="pediatrics" data-category-label="Pediatrics Growth" data-title="WHO Pediatric Growth Percentiles" data-keywords="pediatrics who percentiles z-score growth chart weight height length bmi head circumference infant child boy girl">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">WHO 0–19 y · −/+</span></div>
+            <h3 class="calc-card__title">WHO Growth Percentiles</h3>
+            <p class="calc-card__desc">Weight, Length/Height, BMI, Head Circ., and Weight-for-Length/Height with 1-click −/+ steppers and official WHO SVG curves.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/pediatric-weight-dosing.html" class="calc-card" data-calc-card data-status="live" data-category="pediatrics" data-category-label="Pediatrics Dosing" data-title="Simplified Pediatric Dosing" data-keywords="pediatrics weight age height dosing mg/kg suspension liquid drops amoxicillin clavulanate ibuprofen acetaminophen paracetamol azithromycin cephalexin prednisone bottles">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">Weight / Age / Height</span></div>
+            <h3 class="calc-card__title">Simplified Pediatric Dosing</h3>
+            <p class="calc-card__desc">Enter just weight, age, or height for minimum, recommended, and maximum mL per dose, frequency, and duration.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="pediatrics" data-category-label="Pediatrics" data-title="Pediatric Blood Pressure Percentiles" data-keywords="pediatrics blood pressure percentiles aap 2017 height age hypertension">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Coming soon</span><span class="calc-card__formula-hint">AAP · Age + Height</span></div>
+            <h3 class="calc-card__title">Pediatric BP Percentiles</h3>
+            <p class="calc-card__desc">Systolic and diastolic blood pressure percentiles adjusted by sex, age, and height percentile.</p>
+            <div class="calc-card__footer"><span>In preparation</span></div>
+          </article>
+
+          <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="pediatrics" data-category-label="Pediatrics" data-title="Pediatric Body Surface Area (BSA)" data-keywords="pediatrics bsa body surface area mosteller haycock fluids">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Coming soon</span><span class="calc-card__formula-hint">Mosteller / Haycock</span></div>
+            <h3 class="calc-card__title">Pediatric BSA</h3>
+            <p class="calc-card__desc">Body surface area estimation (m²) and maintenance fluid calculation.</p>
+            <div class="calc-card__footer"><span>In preparation</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Specialty 3: Internal Milieu (4 live) -->
+      <section id="internal-milieu" class="category-section" aria-labelledby="cat-internal">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--med">Specialty</span>
+              <h2 id="cat-internal" class="category-header__title">Internal Milieu</h2>
+            </div>
+            <p class="category-header__desc">Fluid &amp; electrolyte balance, osmolarity, tonicity, and acid-base physiology.</p>
+          </div>
+          <span class="category-header__meta">4 calculators</span>
+        </div>
+
+        <div class="cards-grid">
+          <a href="/en/plasma-osmolarity-calculator/" class="calc-card" data-calc-card data-status="live" data-category="internal-milieu" data-category-label="Internal Milieu" data-title="Plasma Osmolarity" data-keywords="osmolarity osmolality tonicity sodium na glucose urea bun fluid electrolyte hyperosmolar hypoosmolar effective total">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">2×Na⁺ + Glu + Urea</span></div>
+            <h3 class="calc-card__title">Plasma Osmolarity</h3>
+            <p class="calc-card__desc">Calculate total and effective osmolarity (tonicity) from sodium, glucose, and urea or BUN with unit conversion.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/anion-gap.html" class="calc-card" data-calc-card data-status="live" data-category="internal-milieu" data-category-label="Internal Milieu Acid-Base" data-title="Anion Gap" data-keywords="anion gap metabolic acidosis sodium chloride bicarbonate hco3 albumin figge delta acid base mixed">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">Figge · Delta-Delta</span></div>
+            <h3 class="calc-card__title">Anion Gap</h3>
+            <p class="calc-card__desc">Serum anion gap with Figge albumin correction and Delta-Delta ratio for mixed acid-base disorders.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/corrected-sodium.html" class="calc-card" data-calc-card data-status="live" data-category="internal-milieu" data-category-label="Internal Milieu" data-title="Corrected Sodium for Hyperglycemia" data-keywords="corrected sodium hyponatremia hyperglycemia katz hillier dka hhs">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">Katz · Hillier</span></div>
+            <h3 class="calc-card__title">Corrected Sodium</h3>
+            <p class="calc-card__desc">Estimate true serum sodium in hyperglycemia comparing Katz (1.6) and Hillier (2.4) formulas.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+
+          <a href="/en/calculators/free-water-deficit.html" class="calc-card" data-calc-card data-status="live" data-category="internal-milieu" data-category-label="Internal Milieu" data-title="Free Water Deficit" data-keywords="free water deficit hypernatremia sodium total body water tbw">
+            <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">TBW × (Na/Target − 1)</span></div>
+            <h3 class="calc-card__title">Free Water Deficit</h3>
+            <p class="calc-card__desc">Estimate water replacement volume in hypernatremia with TBW profile and chronic safe rate guide.</p>
+            <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Specialty 4: Internal Medicine (7 live, 3 coming soon) -->
+      <section id="internal-medicine" class="category-section" aria-labelledby="cat-internal-medicine">
+        <div class="category-header">
+          <div class="category-header__left">
+            <div class="category-header__title-row">
+              <span class="specialty-badge specialty-badge--clin">Specialty</span>
+              <h2 id="cat-internal-medicine" class="category-header__title">Internal Medicine</h2>
+            </div>
+            <p class="category-header__desc">Cardiology &amp; hemodynamics, nephrology &amp; renal function, clinical pharmacology, and lab unit converters.</p>
+          </div>
+          <span class="category-header__meta">10 calculators</span>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Cardiology &amp; Hemodynamics</h3>
+          <div class="cards-grid">
+            <a href="/en/calculators/mean-arterial-pressure.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Cardiology" data-title="Mean Arterial Pressure (MAP)" data-keywords="map mean arterial pressure systolic diastolic perfusion pulse pressure razminia hemodynamics">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">(SBP + 2×DBP) / 3</span></div>
+              <h3 class="calc-card__title">Mean Arterial Pressure (MAP)</h3>
+              <p class="calc-card__desc">Calculates mean organ perfusion pressure, pulse pressure, and optional HR-adjusted MAP (Razminia).</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/en/calculators/cardiac-output-index.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Cardiology" data-title="Cardiac Output &amp; Cardiac Index" data-keywords="cardiac output index stroke volume heart rate svr mosteller hemodynamics">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">SV × HR · CI · SVR</span></div>
+              <h3 class="calc-card__title">Cardiac Output &amp; Index</h3>
+              <p class="calc-card__desc">Calculates CO, cardiac index (Mosteller), and optional systemic vascular resistance (SVR).</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/en/calculators/corrected-qt-qtc.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Cardiology" data-title="Corrected QT Interval (QTc)" data-keywords="qtc bazett fridericia framingham hodges ecg arrhythmia torsades">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">4 ECG formulas</span></div>
+              <h3 class="calc-card__title">Corrected QT Interval (QTc)</h3>
+              <p class="calc-card__desc">Compares Bazett, Fridericia, Framingham, and Hodges from HR or RR with extreme-rate warning.</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Nephrology &amp; Renal Function</h3>
+          <div class="cards-grid">
+            <a href="/en/calculators/egfr-ckd-epi.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Nephrology Renal" data-title="eGFR (CKD-EPI 2021)" data-keywords="gfr egfr ckd-epi 2021 creatinine kidney renal function kdigo race free">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">CKD-EPI 2021</span></div>
+              <h3 class="calc-card__title">eGFR (CKD-EPI 2021)</h3>
+              <p class="calc-card__desc">Race-free equation in mg/dL or µmol/L with automatic KDIGO G1–G5 staging.</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/en/calculators/cockcroft-gault-creatinine-clearance.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Nephrology Renal" data-title="Creatinine Clearance (Cockcroft-Gault)" data-keywords="creatinine clearance cockcroft gault kidney nephrology ideal adjusted body weight devine obesity">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">ABW · IBW · AjBW</span></div>
+              <h3 class="calc-card__title">Creatinine Clearance</h3>
+              <p class="calc-card__desc">Cockcroft-Gault comparing actual, Devine ideal, and adjusted body weight for obesity dosing.</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+
+            <a href="/en/calculators/fena-feurea.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Nephrology Renal" data-title="FENa &amp; FEUrea" data-keywords="fena feurea fractional excretion sodium urea aki prerenal atn diuretics furosemide nephrology">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">FENa · FEUrea</span></div>
+              <h3 class="calc-card__title">FENa &amp; FEUrea</h3>
+              <p class="calc-card__desc">Differentiate prerenal AKI from ATN, including FEUrea for patients taking diuretics.</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Clinical Pharmacology</h3>
+          <div class="cards-grid">
+            <a href="/en/calculators/hydroxychloroquine-dosing.html" class="calc-card" data-calc-card data-status="live" data-category="internal-medicine" data-category-label="Internal Medicine Pharmacology" data-title="Hydroxychloroquine Dosing" data-keywords="hydroxychloroquine plaquenil hcq internal medicine rheumatology toxicity actual ideal body weight devine aao 2016 weekly 200mg">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--live">Available</span><span class="calc-card__formula-hint">≤ 5.0 mg/kg/d</span></div>
+              <h3 class="calc-card__title">Hydroxychloroquine Dosing</h3>
+              <p class="calc-card__desc">Compare actual weight (AAO 2016) vs Devine ideal weight (2011) with weekly 200 mg tablet schedule.</p>
+              <div class="calc-card__footer"><span>Open calculator</span><span class="calc-card__arrow" aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-subsection">
+          <h3 class="subsection-title">Lab Converters</h3>
+          <div class="cards-grid">
+            <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="internal-medicine" data-category-label="Internal Medicine Converters" data-title="Urea ↔ BUN Converter" data-keywords="urea bun blood urea nitrogen converter mg/dl mmol/l 2.14">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Coming soon</span><span class="calc-card__formula-hint">Urea ≈ BUN × 2.14</span></div>
+              <h3 class="calc-card__title">Urea ↔ BUN Converter</h3>
+              <p class="calc-card__desc">Instant conversion between serum urea and blood urea nitrogen in mg/dL and mmol/L.</p>
+              <div class="calc-card__footer"><span>In preparation</span></div>
+            </article>
+
+            <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="internal-medicine" data-category-label="Internal Medicine Converters" data-title="Glucose Converter" data-keywords="glucose mg/dl mmol/l factor 18 converter">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Coming soon</span><span class="calc-card__formula-hint">Factor 18</span></div>
+              <h3 class="calc-card__title">Glucose Converter</h3>
+              <p class="calc-card__desc">Switch glucose values between conventional (mg/dL) and SI (mmol/L) units.</p>
+              <div class="calc-card__footer"><span>In preparation</span></div>
+            </article>
+
+            <article class="calc-card calc-card--soon" data-calc-card data-status="soon" data-category="internal-medicine" data-category-label="Internal Medicine Converters" data-title="Pressure Converter" data-keywords="pressure mmhg kpa cmh2o arterial blood gas respiratory">
+              <div class="calc-card__top"><span class="calc-card__badge calc-card__badge--soon">Coming soon</span><span class="calc-card__formula-hint">mmHg · kPa · cmH₂O</span></div>
+              <h3 class="calc-card__title">Pressure Converter</h3>
+              <p class="calc-card__desc">Handy for respiratory physiology, blood gases, and international literature.</p>
+              <div class="calc-card__footer"><span>In preparation</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational tools for study and academic review. They do not replace licensed clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="#ophthalmology">Ophthalmology</a>
+          <a href="#pediatrics">Pediatrics</a>
+          <a href="#internal-milieu">Internal Milieu</a>
+          <a href="#internal-medicine">Internal Medicine</a>
+          <a href="/" hreflang="es" lang="es">Español</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/search.js" defer></script>
+</body>
+</html>

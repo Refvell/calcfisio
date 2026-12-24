@@ -1,0 +1,16 @@
+{
+  "name": "calcfisio",
+  "version": "1.0.0",
+  "description": "Calculadoras médicas y de fisiología bilingües (ES/EN), estáticas y listas para Cloudflare Pages (calcfisio.com).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build:who": "node scripts/build-who-lms.mjs",
+    "build:pages": "node scripts/build-ophthalmology.mjs && node scripts/build-specialty-pages.mjs && node scripts/build-expansion-pages.mjs && node scripts/build-legal-pages.mjs",
+    "build:seo": "node scripts/generate-seo.mjs",
+    "build": "npm run build:pages && npm run build:seo",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

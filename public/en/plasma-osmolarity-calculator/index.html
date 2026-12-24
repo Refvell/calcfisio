@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plasma Osmolarity Calculator (Total &amp; Effective) | CalcFisio</title>
+  <meta name="description" content="Calculate total and effective plasma osmolarity (tonicity) in real time using Sodium, Glucose, and Urea or BUN with automatic unit conversion and step-by-step guide.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/plasma-osmolarity-calculator/">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadora-osmolaridad-plasmatica/">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/plasma-osmolarity-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadora-osmolaridad-plasmatica/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Plasma Osmolarity Calculator | CalcFisio">
+  <meta property="og:description" content="Real-time total and effective osmolarity (tonicity) with automatic Urea/BUN and mg/dL ↔ mmol/L conversion.">
+  <meta property="og:url" content="https://calcfisio.com/en/plasma-osmolarity-calculator/">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (future) -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Plasma Osmolarity Calculator",
+    "url": "https://calcfisio.com/en/plasma-osmolarity-calculator/",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalCondition",
+      "name": "Fluid and electrolyte balance and plasma osmolarity"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio home">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu" aria-current="page">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadora-osmolaridad-plasmatica/" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#internal-milieu">Internal Milieu</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Plasma Osmolarity</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Plasma Osmolarity Calculator</h1>
+      <p class="page-header__lead">
+        Compute total and effective plasma osmolarity (tonicity) in real time from sodium, glucose, and urea or BUN. Switching units automatically converts the entered value.
+      </p>
+    </header>
+
+    <section class="calc-layout" aria-label="Interactive plasma osmolarity calculator">
+      <div class="panel">
+        <h2 class="panel__title">Lab inputs</h2>
+        <p class="panel__subtitle">Enter serum values (both dot and comma decimals are accepted).</p>
+
+        <div class="preset-bar" role="group" aria-label="Example clinical cases">
+          <span class="preset-bar__label">Quick cases</span>
+          <button type="button" class="preset-btn is-active" data-preset="normal">Normal</button>
+          <button type="button" class="preset-btn" data-preset="hiperglucemia">Hyperglycemia</button>
+          <button type="button" class="preset-btn" data-preset="hiponatremia">Hyponatremia</button>
+          <button type="button" class="preset-btn" data-preset="uremia">Uremia</button>
+        </div>
+
+        <form class="calc-form" novalidate onsubmit="return false;">
+          <div class="field-group">
+            <div class="field-header">
+              <label for="sodium" class="field-label">Sodium (Na⁺)</label>
+              <span class="field-ref">Ref.: 135–145 mEq/L</span>
+            </div>
+            <div id="sodium-row" class="input-unit-row">
+              <input id="sodium" name="sodium" type="text" inputmode="decimal" class="field-input" placeholder="e.g., 140" autocomplete="off" aria-describedby="sodium-message">
+              <label for="sodium-unit" class="sr-only">Sodium unit</label>
+              <select id="sodium-unit" class="field-unit-select" aria-label="Sodium unit">
+                <option value="mEq/L" selected>mEq/L</option>
+                <option value="mmol/L">mmol/L</option>
+              </select>
+            </div>
+            <p class="field-hint">For monovalent Na⁺, 1 mEq/L equals exactly 1 mmol/L.</p>
+            <p id="sodium-message" class="field-message" role="alert" hidden></p>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="glucose" class="field-label">Glucose</label>
+              <span id="glucose-ref" class="field-ref">Fasting ref.: 70–100 mg/dL</span>
+            </div>
+            <div id="glucose-row" class="input-unit-row">
+              <input id="glucose" name="glucose" type="text" inputmode="decimal" class="field-input" placeholder="e.g., 90" autocomplete="off" aria-describedby="glucose-message">
+              <label for="glucose-unit" class="sr-only">Glucose unit</label>
+              <select id="glucose-unit" class="field-unit-select" aria-label="Glucose unit">
+                <option value="mg/dL" selected>mg/dL</option>
+                <option value="mmol/L">mmol/L</option>
+              </select>
+            </div>
+            <p id="glucose-message" class="field-message" role="alert" hidden></p>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label id="nitrogen-label" for="nitrogen" class="field-label">Serum urea</label>
+              <div class="segmented-control" role="group" aria-label="Switch between Urea and BUN">
+                <button type="button" class="segmented-control__btn" data-nitrogen-type="urea" aria-pressed="true">Urea</button>
+                <button type="button" class="segmented-control__btn" data-nitrogen-type="bun" aria-pressed="false">BUN</button>
+              </div>
+            </div>
+            <div id="nitrogen-row" class="input-unit-row">
+              <input id="nitrogen" name="nitrogen" type="text" inputmode="decimal" class="field-input" placeholder="e.g., 30" autocomplete="off" aria-describedby="nitrogen-ref nitrogen-message">
+              <label for="nitrogen-unit" class="sr-only">Urea or BUN unit</label>
+              <select id="nitrogen-unit" class="field-unit-select" aria-label="Urea or BUN unit">
+                <option value="mg/dL" selected>mg/dL</option>
+                <option value="mmol/L">mmol/L</option>
+              </select>
+            </div>
+            <p id="nitrogen-ref" class="field-hint">Ref.: 15–45 mg/dL</p>
+            <p id="nitrogen-message" class="field-message" role="alert" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="reset-form" class="btn btn--secondary btn--sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                <path d="M3 3v5h5"/>
+              </svg>
+              <span>Reset values</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel" aria-live="polite" aria-atomic="false">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Total osmolarity</span>
+              <span id="total-badge" class="status-badge" data-status="normal">Normal</span>
+            </div>
+            <div class="result-card__value-row">
+              <span id="total-value" class="result-value">290.0</span>
+              <span class="result-unit">mOsm/L</span>
+            </div>
+            <p class="result-ref">Normal reference range: 275–295 mOsm/L</p>
+
+            <div class="range-gauge" aria-hidden="true">
+              <div class="range-gauge__track">
+                <div class="range-gauge__seg range-gauge__seg--low"></div>
+                <div class="range-gauge__seg range-gauge__seg--normal"></div>
+                <div class="range-gauge__seg range-gauge__seg--high"></div>
+                <div id="gauge-marker" class="range-gauge__marker" data-hidden="false"></div>
+              </div>
+              <div class="range-gauge__scale">
+                <span>240</span>
+                <span>275</span>
+                <span>295</span>
+                <span>330</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="result-card result-card--secondary">
+            <div class="result-card__head">
+              <span class="result-card__label">Effective osmolarity (tonicity)</span>
+              <span id="effective-badge" class="status-badge" data-status="normal">Isotonic / Normal</span>
+            </div>
+            <div class="result-card__value-row">
+              <span id="effective-value" class="result-value">285.0</span>
+              <span class="result-unit">mOsm/L</span>
+            </div>
+            <p class="result-ref">Normal reference range: 275–290 mOsm/L (excludes urea)</p>
+          </div>
+
+          <div id="clinical-note" class="clinical-note" role="status"></div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Formula used</div>
+            <div id="formula-symbolic" class="formula-box__symbolic">Total Osm = 2 × Na⁺ + (Glucose / 18) + (Urea / 6)</div>
+            <div id="formula-calc" class="formula-box__calc">Total = 280.0 + 5.0 + 5.0 = 290.0 mOsm/L</div>
+          </div>
+
+          <ul class="breakdown-list" aria-label="Osmolar contribution by solute">
+            <li class="breakdown-list__item">
+              <span class="breakdown-list__name">2 × Sodium (Na⁺)<span class="breakdown-list__tag">Effective osmole</span></span>
+              <span id="breakdown-na" class="breakdown-list__val">280.0 mOsm/L</span>
+            </li>
+            <li class="breakdown-list__item">
+              <span class="breakdown-list__name">Glucose<span class="breakdown-list__tag">Effective osmole</span></span>
+              <span id="breakdown-glu" class="breakdown-list__val">5.0 mOsm/L</span>
+            </li>
+            <li class="breakdown-list__item">
+              <span id="breakdown-nitrogen-name" class="breakdown-list__name">Urea<span class="breakdown-list__tag">Ineffective osmole</span></span>
+              <span id="breakdown-nitrogen" class="breakdown-list__val">5.0 mOsm/L</span>
+            </li>
+          </ul>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span data-copy-label>Copy result</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: In-article placeholder -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section" aria-labelledby="guide-title">
+      <section>
+        <h2 id="guide-title">Step-by-step didactic explanation</h2>
+        <p>
+          <strong>Plasma osmolarity</strong> measures the total concentration of osmotically active particles per liter of plasma (<code>mOsm/L</code>). In routine physiology it is nearly interchangeable with <em>osmolality</em> (<code>mOsm/kg</code> of water) in dilute biological fluids.
+        </p>
+        <div class="callout" style="margin-top: 1rem;">
+          <div class="callout__title">Your current calculation</div>
+          <p id="live-example-text">With the default normal values, total osmolarity is 290.0 mOsm/L and effective osmolarity is 285.0 mOsm/L.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3>Where each number comes from</h3>
+        <ol class="step-list">
+          <li><div class="step-list__body"><strong>Sodium: <code>2 × [Na⁺]</code></strong><p>Sodium is the main extracellular cation and is multiplied by 2 to account for its accompanying anions (primarily <code>Cl⁻</code> and <code>HCO₃⁻</code>).</p></div></li>
+          <li><div class="step-list__body"><strong>Glucose: <code>Glucose (mg/dL) / 18</code></strong><p>Molecular weight is ~180 g/mol, so dividing mg/dL by <code>18</code> converts to mmol/L (mOsm/L).</p></div></li>
+          <li><div class="step-list__body"><strong>Urea or BUN: <code>Urea / 6</code> or <code>BUN / 2.8</code></strong><p>Full urea weighs ~60 g/mol (÷ 6), while blood urea nitrogen measures only the two nitrogen atoms (~28 g/mol, ÷ 2.8). Thus <code>Urea ≈ BUN × 2.14</code>.</p></div></li>
+          <li><div class="step-list__body"><strong>Total vs. effective osmolarity (tonicity)</strong><p>Urea freely crosses most cell membranes and is an <strong>ineffective osmole</strong>. Effective osmolarity (<code>2 × Na⁺ + Glucose/18</code>) governs net water shifts across cell membranes.</p></div></li>
+        </ol>
+      </section>
+
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> CalcFisio is designed for academic study and quick review. Reference ranges vary slightly across laboratories; never rely on an isolated calculation for clinical diagnosis or therapy.
+      </aside>
+    </article>
+
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/" class="btn btn--secondary">← Back to calculator catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">Educational physiology and ophthalmology calculators. They do not replace clinical judgment.</p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/osmolaridad.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simplified Pediatric Dosing Calculator (Weight, Age or Height to mL) | CalcFisio</title>
+  <meta name="description" content="Compute pediatric liquid dosing (minimum, recommended, and maximum mL per dose) from weight, age, or height (WHO P50 estimate), plus frequency and days.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/pediatric-weight-dosing">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/dosis-pediatrica-peso">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/pediatric-weight-dosing">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/dosis-pediatrica-peso">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Simplified Pediatric Dosing Calculator (Weight, Age or Height to mL) | CalcFisio">
+  <meta property="og:description" content="Compute pediatric liquid dosing (minimum, recommended, and maximum mL per dose) from weight, age, or height (WHO P50 estimate), plus frequency and days.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/pediatric-weight-dosing">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Simplified Pediatric Dosing",
+  "url": "https://calcfisio.com/en/calculators/pediatric-weight-dosing",
+  "inLanguage": "en",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Pediatrics"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics" aria-current="page">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/dosis-pediatrica-peso.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#pediatrics">Pediatrics</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Pediatric Dosing</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Simplified Pediatric Dosing</h1>
+      <p class="page-header__lead">Pick a medication and enter just weight, age, or height to get minimum, recommended, and maximum mL per dose, how often to give it, and for how many days.</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="Pediatric weight-based dosing calculator">
+      <div class="panel">
+        <h2 class="panel__title">Quick dosing setup</h2>
+        <p class="panel__subtitle">Choose a medication and enter just weight, age, or height.</p>
+
+        <form id="pdose-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="field-group">
+            <label for="pdose-drug" class="field-label"><span class="pdose-step-tag" aria-hidden="true">1</span>Medication &amp; bottle strength</label>
+            <select id="pdose-drug" class="field-input">
+              <option value="amox_alta" selected>Amoxicillin (high-dose — AOM / CAP)</option>
+              <option value="amox_std">Amoxicillin (standard)</option>
+              <option value="amox_clav">Amoxicillin / Clavulanate (amox. base)</option>
+              <option value="paracetamol">Acetaminophen / Paracetamol</option>
+              <option value="ibuprofeno">Ibuprofen (≥ 6 months)</option>
+              <option value="azitromicina">Azithromycin</option>
+              <option value="cefalexina">Cephalexin</option>
+              <option value="prednisona">Prednisone oral liquid</option>
+              <option value="custom">Custom medication</option>
+            </select>
+            <div id="pdose-presentations" class="pdose-pres-bar" role="group" aria-label="Presentation strengths"></div>
+            <p id="pdose-drug-note" class="field-hint"></p>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <span class="field-label"><span class="pdose-step-tag" aria-hidden="true">2</span>Child measurement (choose one)</span>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Patient metric">
+              <button type="button" class="segmented-control__btn" data-pdose-child-mode="weight" aria-pressed="true">Weight (kg)</button>
+              <button type="button" class="segmented-control__btn" data-pdose-child-mode="age" aria-pressed="false">Age</button>
+              <button type="button" class="segmented-control__btn" data-pdose-child-mode="height" aria-pressed="false">Height (cm)</button>
+            </div>
+
+            <div id="pdose-input-weight" style="margin-top:0.65rem;">
+              <label for="pdose-weight" class="sr-only">Child weight</label>
+              <div class="ped-stepper">
+                <button type="button" class="ped-stepper__btn" data-pdose-step="weight" data-dir="-1" aria-label="Decrease weight">−</button>
+                <input id="pdose-weight" type="text" inputmode="decimal" class="field-input" value="15" placeholder="e.g. 15">
+                <button type="button" class="ped-stepper__btn" data-pdose-step="weight" data-dir="1" aria-label="Increase weight">+</button>
+                <label for="pdose-weight-unit" class="sr-only">Weight unit</label>
+                <select id="pdose-weight-unit" class="field-unit-select">
+                  <option value="kg" selected>kg</option>
+                  <option value="lb">lb</option>
+                </select>
+              </div>
+              <div class="preset-bar" style="margin-top:0.5rem;" role="group" aria-label="Quick weights">
+                <span class="preset-bar__label">Quick:</span>
+                <button type="button" class="preset-btn" data-pdose-quick-wt="8">8 kg</button>
+                <button type="button" class="preset-btn" data-pdose-quick-wt="12">12 kg</button>
+                <button type="button" class="preset-btn" data-pdose-quick-wt="15">15 kg</button>
+                <button type="button" class="preset-btn" data-pdose-quick-wt="20">20 kg</button>
+                <button type="button" class="preset-btn" data-pdose-quick-wt="30">30 kg</button>
+              </div>
+            </div>
+
+            <div id="pdose-input-age" class="oph-two-col" style="margin-top:0.65rem;" hidden>
+              <div>
+                <label for="pdose-age-years" class="field-hint">Years (0–19)</label>
+                <div class="ped-stepper ped-stepper--compact">
+                  <button type="button" class="ped-stepper__btn" data-pdose-step="age-years" data-dir="-1" aria-label="Decrease years">−</button>
+                  <input id="pdose-age-years" type="text" inputmode="numeric" class="field-input" value="3">
+                  <button type="button" class="ped-stepper__btn" data-pdose-step="age-years" data-dir="1" aria-label="Increase years">+</button>
+                </div>
+              </div>
+              <div>
+                <label for="pdose-age-months" class="field-hint">Months (0–11)</label>
+                <div class="ped-stepper ped-stepper--compact">
+                  <button type="button" class="ped-stepper__btn" data-pdose-step="age-months" data-dir="-1" aria-label="Decrease months">−</button>
+                  <input id="pdose-age-months" type="text" inputmode="numeric" class="field-input" value="0">
+                  <button type="button" class="ped-stepper__btn" data-pdose-step="age-months" data-dir="1" aria-label="Increase months">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="pdose-input-height" style="margin-top:0.65rem;" hidden>
+              <label for="pdose-height" class="sr-only">Child length or height</label>
+              <div class="ped-stepper">
+                <button type="button" class="ped-stepper__btn" data-pdose-step="height" data-dir="-1" aria-label="Decrease height">−</button>
+                <input id="pdose-height" type="text" inputmode="decimal" class="field-input" value="96">
+                <button type="button" class="ped-stepper__btn" data-pdose-step="height" data-dir="1" aria-label="Increase height">+</button>
+                <label for="pdose-height-unit" class="sr-only">Height unit</label>
+                <select id="pdose-height-unit" class="field-unit-select">
+                  <option value="cm" selected>cm</option>
+                  <option value="in">in</option>
+                </select>
+              </div>
+            </div>
+
+            <p id="pdose-est-chip" class="pdose-est-chip" hidden></p>
+          </div>
+
+          <details id="pdose-advanced" class="pdose-advanced">
+            <summary>Adjust manually / custom parameters</summary>
+            <div class="calc-form" style="gap:0.75rem;">
+              <div class="field-group">
+                <div class="field-header">
+                  <label for="pdose-mgkg" class="field-label">Target dose (<span id="pdose-dose-unit-lbl">mg/kg/day</span>)</label>
+                  <div class="segmented-control" role="group" aria-label="Dose mode">
+                    <button type="button" class="segmented-control__btn" data-pdose-mode="per_day" aria-pressed="true">Per day</button>
+                    <button type="button" class="segmented-control__btn" data-pdose-mode="per_dose" aria-pressed="false">Per dose</button>
+                  </div>
+                </div>
+                <div class="oph-two-col">
+                  <div>
+                    <input id="pdose-mgkg" type="text" inputmode="decimal" class="field-input" value="85">
+                    <p class="field-hint">mg/kg</p>
+                  </div>
+                  <div>
+                    <label for="pdose-interval" class="sr-only">Interval</label>
+                    <select id="pdose-interval" class="field-input">
+                      <option value="4">Every 4 h (6×/day)</option>
+                      <option value="6">Every 6 h (4×/day)</option>
+                      <option value="8">Every 8 h (3×/day)</option>
+                      <option value="12" selected>Every 12 h (2×/day)</option>
+                      <option value="24">Every 24 h (1×/day)</option>
+                    </select>
+                    <p class="field-hint">Interval</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Suspension concentration (mg / mL)</span>
+                <div class="oph-two-col">
+                  <div>
+                    <label for="pdose-conc-mg" class="field-hint">Strength (mg)</label>
+                    <input id="pdose-conc-mg" type="text" inputmode="decimal" class="field-input" value="500">
+                  </div>
+                  <div>
+                    <label for="pdose-conc-ml" class="field-hint">Per volume (mL)</label>
+                    <input id="pdose-conc-ml" type="text" inputmode="decimal" class="field-input" value="5">
+                  </div>
+                </div>
+              </div>
+
+              <div class="oph-three-col">
+                <div class="field-group">
+                  <label for="pdose-max-day" class="field-hint">Max mg/day</label>
+                  <input id="pdose-max-day" type="text" inputmode="decimal" class="field-input" value="3000" placeholder="—">
+                </div>
+                <div class="field-group">
+                  <label for="pdose-max-single" class="field-hint">Max mg/dose</label>
+                  <input id="pdose-max-single" type="text" inputmode="decimal" class="field-input" value="1500" placeholder="—">
+                </div>
+                <div class="field-group">
+                  <label for="pdose-days" class="field-hint">Duration (days)</label>
+                  <input id="pdose-days" type="text" inputmode="decimal" class="field-input" value="7">
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <p id="pdose-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="result-primary">
+          <div class="result-label">Recommended volume per dose</div>
+          <div class="result-value-row">
+            <span id="pdose-ml-dose" class="result-value">6.4</span>
+            <span class="result-unit">mL</span>
+          </div>
+          <div id="pdose-freq-text" class="result-ref">Weight: 15.0 kg</div>
+          <span id="pdose-badge" class="status-badge status-badge--ok"></span>
+        </div>
+
+        <div class="pdose-schedule-banner" role="group" aria-label="Dosing schedule">
+          <div class="pdose-schedule-pill">
+            <span class="pdose-schedule-pill__label">How often</span>
+            <strong id="pdose-every-big" class="pdose-schedule-pill__val">Every 12 hours</strong>
+            <span id="pdose-every-sub" class="pdose-schedule-pill__sub">2 doses per day</span>
+          </div>
+          <div class="pdose-schedule-pill">
+            <span class="pdose-schedule-pill__label">Duration</span>
+            <strong id="pdose-days-big" class="pdose-schedule-pill__val">For 7 days</strong>
+            <span id="pdose-days-sub" class="pdose-schedule-pill__sub">Usual: 7–10 days</span>
+          </div>
+        </div>
+
+        <div class="pdose-range-grid" role="group" aria-label="Dose range per administration">
+          <div class="pdose-range-card">
+            <span class="pdose-range-card__label">Minimum</span>
+            <strong id="pdose-min-ml" class="pdose-range-card__vol">—</strong>
+            <span id="pdose-min-meta" class="pdose-range-card__meta">—</span>
+            <span id="pdose-min-cap" class="pdose-range-card__cap" hidden>Cap</span>
+          </div>
+          <div class="pdose-range-card pdose-range-card--rec">
+            <span class="pdose-range-card__label">Recommended</span>
+            <strong id="pdose-rec-ml" class="pdose-range-card__vol">—</strong>
+            <span id="pdose-rec-meta" class="pdose-range-card__meta">—</span>
+            <span id="pdose-rec-cap" class="pdose-range-card__cap" hidden>Cap</span>
+          </div>
+          <div class="pdose-range-card">
+            <span class="pdose-range-card__label">Maximum</span>
+            <strong id="pdose-max-ml" class="pdose-range-card__vol">—</strong>
+            <span id="pdose-max-meta" class="pdose-range-card__meta">—</span>
+            <span id="pdose-max-cap" class="pdose-range-card__cap" hidden>Cap</span>
+          </div>
+        </div>
+
+        <p id="pdose-warn" class="ped-note" style="margin-top:0.85rem;border-color:var(--status-high-border);background:var(--status-high-bg);color:var(--status-high);" hidden></p>
+        <p id="pdose-tip" class="ped-note" style="margin-top:0.65rem;" hidden></p>
+
+        <div class="oph-metrics-grid oph-metrics-grid--3" style="margin-top:0.9rem;">
+          <div class="oph-metric">
+            <span class="oph-metric__label">Daily total (rec.)</span>
+            <span id="pdose-mg-day" class="oph-metric__val" style="font-size:0.95rem;">—</span>
+            <span class="oph-metric__hint">24-hour sum</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Course volume</span>
+            <span id="pdose-total-ml" class="oph-metric__val" style="font-size:0.95rem;">—</span>
+            <span class="oph-metric__hint">Full treatment</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Est. bottles</span>
+            <span id="pdose-bottles" class="oph-metric__val" style="font-size:0.86rem;">—</span>
+            <span class="oph-metric__hint">60 / 90 mL</span>
+          </div>
+        </div>
+
+        <div class="formula-box" style="margin-top:0.9rem;">
+          <div class="formula-box__label">Calculation (recommended)</div>
+          <code id="pdose-formula-live" class="formula-box__code"></code>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="pdose-copy" class="btn btn--primary" data-copy-label>Copy dosing line</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>How the dosing range is calculated</h2>
+        <p><code>mL per dose = (Weight [kg] × Dose [mg/kg/dose]) ÷ Concentration [mg/mL]</code></p>
+        <p>Every preset displays the <strong>minimum</strong>, <strong>recommended</strong>, and <strong>maximum</strong> per-dose volume side by side while automatically enforcing adult safety caps.</p>
+        <h3>Estimated weight from age or height</h3>
+        <ul>
+          <li><strong>WHO P50 estimate:</strong> when actual weight is unavailable, selecting <em>Age</em> or <em>Height</em> uses the WHO median (boys/girls average). Always confirm with measured weight when available.</li>
+          <li><strong>Oral drops:</strong> always measure with an oral syringe in mL or confirm the exact package dropper calibration.</li>
+        </ul>
+      
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool only. Always verify indication, minimum age, allergies, renal function, and exact local formulation before prescribing or administering.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#pediatrics" class="btn btn--secondary">← Back to Pediatrics</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational calculators for ophthalmology, pediatrics, internal milieu, and internal medicine. They do not replace clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/who-lms-data.js" defer></script>
+  <script src="/assets/js/pediatria-dosis.js" defer></script>
+</body>
+</html>

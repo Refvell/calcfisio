@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farnsworth D-15 Test Calculator (Polar Plot &amp; Scoring) | CalcFisio</title>
+  <meta name="description" content="Plot and score the Farnsworth D-15 and Lanthony D-15 (desaturated) color vision tests online. Generates the SVG polar chart with Protan, Deutan, and Tritan axes plus Vingrys &amp; King-Smith indices.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/farnsworth-d15-test">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/farnsworth-d15-test">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Farnsworth D-15 Test Calculator (Polar Plot &amp; Scoring) | CalcFisio">
+  <meta property="og:description" content="Online Farnsworth D-15 and Lanthony D-15 scorer with SVG polar diagram and quantitative Vingrys &amp; King-Smith (1988) metrics.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/farnsworth-d15-test">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (future) -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Farnsworth D-15 Test Calculator",
+    "url": "https://calcfisio.com/en/calculators/farnsworth-d15-test",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalTest",
+      "name": "Farnsworth Panel D-15 and Lanthony Desaturated D-15 color vision test"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio home">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/prueba-farnsworth-d15.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Farnsworth D-15 Test</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Farnsworth D-15 Test Calculator</h1>
+      <p class="page-header__lead">
+        Enter the order of the 15 caps after the pilot cap (P) to instantly generate the SVG polar plot with Protan, Deutan, and Tritan axes plus Vingrys &amp; King-Smith (1988) quantitative scoring.
+      </p>
+    </header>
+
+    <section class="calc-layout" aria-label="Interactive Farnsworth D-15 calculator">
+      <div class="panel">
+        <h2 class="panel__title">Cap sequence</h2>
+        <p class="panel__subtitle">Pick each cap in the order arranged by the subject or paste the full sequence below.</p>
+
+        <div class="d15-controls-row">
+          <div class="d15-control-group">
+            <span class="d15-control-label">Test type</span>
+            <div class="segmented-control" role="group" aria-label="D-15 test type">
+              <button type="button" class="segmented-control__btn" data-d15-test="standard" aria-pressed="true">Farnsworth D-15</button>
+              <button type="button" class="segmented-control__btn" data-d15-test="desaturated" aria-pressed="false">Lanthony D-15</button>
+            </div>
+          </div>
+
+          <div class="d15-control-group">
+            <span class="d15-control-label">Eye tested</span>
+            <div class="segmented-control" role="group" aria-label="Eye tested">
+              <button type="button" class="segmented-control__btn" data-d15-eye="OD" aria-pressed="true">OD</button>
+              <button type="button" class="segmented-control__btn" data-d15-eye="OS" aria-pressed="false">OS</button>
+              <button type="button" class="segmented-control__btn" data-d15-eye="Binocular" aria-pressed="false">Binocular</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="preset-bar" role="group" aria-label="Example clinical patterns">
+          <span class="preset-bar__label">Presets</span>
+          <button type="button" class="preset-btn is-active" data-d15-preset="normal">Normal</button>
+          <button type="button" class="preset-btn" data-d15-preset="protan">Protan</button>
+          <button type="button" class="preset-btn" data-d15-preset="deutan">Deutan</button>
+          <button type="button" class="preset-btn" data-d15-preset="tritan">Tritan</button>
+          <button type="button" class="preset-btn" data-d15-preset="difuso">Diffuse</button>
+        </div>
+
+        <div class="field-group" style="margin-bottom: 1rem;">
+          <div class="field-header">
+            <label for="d15-sequence-input" class="field-label">Quick sequence</label>
+            <span class="field-ref">15 numbers (1–15)</span>
+          </div>
+          <div class="d15-seq-row">
+            <input id="d15-sequence-input" type="text" class="d15-seq-input" placeholder="e.g., 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15" autocomplete="off" spellcheck="false">
+            <button type="button" id="d15-apply-seq" class="btn btn--secondary btn--sm">Apply</button>
+          </div>
+          <p class="field-hint">Accepts comma, space, or hyphen separators (ignores a leading "P" if included).</p>
+        </div>
+
+        <div id="d15-validation-bar" class="d15-validation-bar" role="status" aria-live="polite">
+          <span class="d15-validation-dot" aria-hidden="true"></span>
+          <span id="d15-validation-text">Valid sequence: all 15 caps are present without duplicates.</span>
+        </div>
+
+        <div id="d15-slots" class="d15-slots-grid" aria-label="Visual selector for 15 caps"></div>
+
+        <label class="d15-option-row" for="d15-fm100-toggle">
+          <input id="d15-fm100-toggle" type="checkbox">
+          <span>Also calculate FM-100 style TES (optional)</span>
+        </label>
+
+        <div class="form-actions">
+          <button type="button" id="d15-reset" class="btn btn--secondary btn--sm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+            <span>Reset (1–15)</span>
+          </button>
+          <button type="button" id="d15-shuffle" class="btn btn--ghost btn--sm">Shuffle randomly</button>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite" aria-atomic="false">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Preliminary classification</span>
+              <span id="d15-status-badge" class="status-badge" data-status="normal">Normal</span>
+            </div>
+            <p id="d15-class-label" style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.25rem;">
+              Normal color vision (perfect order)
+            </p>
+            <p class="result-ref">Combined criterion: C-index ≤ 1.78 and &lt; 2 major crossings (Vingrys &amp; King-Smith, 1988).</p>
+          </div>
+
+          <div class="d15-chart-card">
+            <div class="d15-chart-header">
+              <span class="d15-chart-title">Vector polar plot</span>
+              <div class="segmented-control" role="group" aria-label="Chart view">
+                <button type="button" class="segmented-control__btn" data-d15-view="classic" aria-pressed="true">Classic D-15</button>
+                <button type="button" class="segmented-control__btn" data-d15-view="cieluv" aria-pressed="false">CIELUV u*v*</button>
+              </div>
+            </div>
+
+            <div id="d15-svg-wrap" class="d15-svg-wrap"></div>
+
+            <div class="d15-legend" aria-label="Chart legend">
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--protan"></span>Protan</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--deutan"></span>Deutan</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--tritan"></span>Tritan</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--solid d15-legend__line--path"></span>Sequence</span>
+              <span class="d15-legend__item"><span class="d15-legend__line d15-legend__line--solid d15-legend__line--crossing"></span>Major crossing</span>
+            </div>
+          </div>
+
+          <div class="d15-metrics-grid" aria-label="Quantitative D-15 indices">
+            <div class="d15-metric"><span class="d15-metric__label">Confusion angle</span><span id="d15-angle" class="d15-metric__val">+62.0°</span><span class="d15-metric__hint">Axis type</span></div>
+            <div class="d15-metric"><span class="d15-metric__label">C-index</span><span id="d15-c-index" class="d15-metric__val">1.00</span><span class="d15-metric__hint">Normal ≤ 1.78</span></div>
+            <div class="d15-metric"><span class="d15-metric__label">S-index</span><span id="d15-s-index" class="d15-metric__val">1.38</span><span class="d15-metric__hint">Polarity ≥ 1.80</span></div>
+            <div class="d15-metric"><span class="d15-metric__label">TES (Vingrys)</span><span id="d15-tes" class="d15-metric__val">11.4</span><span class="d15-metric__hint">Ideal 11.4 / 6.3</span></div>
+            <div class="d15-metric"><span class="d15-metric__label">Crossings / Minor</span><span id="d15-crossings" class="d15-metric__val">0 / 0</span><span class="d15-metric__hint">Jump ≥4 / 2–3</span></div>
+            <div class="d15-metric"><span class="d15-metric__label">TCDS (CCI)</span><span id="d15-cci" class="d15-metric__val">164.5 (1.00)</span><span class="d15-metric__hint">Sum ΔE CIELUV</span></div>
+            <div id="d15-fm100-card" class="d15-metric" hidden><span class="d15-metric__label">FM-100 style TES</span><span id="d15-fm100-val" class="d15-metric__val">0</span><span class="d15-metric__hint">Perfect order = 0</span></div>
+          </div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Moment of inertia radii</div>
+            <div id="d15-formula-detail" class="formula-box__symbolic">R_major = 9.23 · R_minor = 6.71 · C-index = R_major / 9.23 = 1.00</div>
+          </div>
+
+          <div id="d15-clinical-note" class="clinical-note" role="status"></div>
+
+          <div class="action-row">
+            <button type="button" id="d15-download-svg" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download SVG chart</span>
+            </button>
+            <button type="button" id="d15-copy-report" class="btn btn--secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span data-copy-label>Copy report</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section" aria-labelledby="d15-guide-title">
+      <section>
+        <h2 id="d15-guide-title">How to interpret the polar plot and indices</h2>
+        <p>
+          The <strong>Farnsworth D-15</strong> test evaluates color discrimination by asking the observer to arrange 15 caps in hue order starting from the fixed pilot cap (<strong>P</strong>). Normal performance traces a smooth circle around the perimeter, while significant color vision deficits produce diametral crossings parallel to the <strong>Protan</strong>, <strong>Deutan</strong>, or <strong>Tritan</strong> confusion axes.
+        </p>
+        <p>
+          <em>References:</em> Farnsworth D. (1947); Lanthony P. (1978), <em>Documenta Ophthalmologica</em>; Vingrys A. J. &amp; King-Smith P. E. (1988), <em>IOVS</em> 29(1): 50–63.
+        </p>
+      </section>
+
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> This tool plots and scores the sequence recorded from a physical test. Screen colors are illustrative and do not replace calibrated Munsell caps under CIE C / D65 lighting.
+      </aside>
+    </article>
+
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">Educational physiology and ophthalmology calculators.</p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/farnsworth-d15.js" defer></script>
+</body>
+</html>

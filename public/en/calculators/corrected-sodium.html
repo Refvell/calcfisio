@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corrected Sodium Calculator for Hyperglycemia (Katz &amp; Hillier) | CalcFisio</title>
+  <meta name="description" content="Estimate true serum sodium in hyperglycemia comparing Katz (1.6) and Hillier (2.4) formulas in mg/dL or mmol/L.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/corrected-sodium">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/sodio-corregido-glucemia">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/corrected-sodium">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/sodio-corregido-glucemia">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Corrected Sodium Calculator for Hyperglycemia (Katz &amp; Hillier) | CalcFisio">
+  <meta property="og:description" content="Estimate true serum sodium in hyperglycemia comparing Katz (1.6) and Hillier (2.4) formulas in mg/dL or mmol/L.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/corrected-sodium">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Corrected Sodium for Hyperglycemia",
+  "url": "https://calcfisio.com/en/calculators/corrected-sodium",
+  "inLanguage": "en",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Internal Milieu"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu" aria-current="page">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/sodio-corregido-glucemia.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#internal-milieu">Internal Milieu</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Corrected Sodium</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Corrected Sodium for Hyperglycemia</h1>
+      <p class="page-header__lead">Estimate true serum sodium after accounting for osmotic water shift using Katz (1973) and Hillier (1999).</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="Corrected sodium calculator">
+      <div class="panel">
+        <h2 class="panel__title">Serum sodium &amp; glucose</h2>
+        <p class="panel__subtitle">Compares Katz (1.6) and Hillier (2.4) hyperglycemia correction factors.</p>
+
+        <div class="preset-bar" role="group" aria-label="Examples">
+          <span class="preset-bar__label">Examples</span>
+          <button type="button" class="preset-btn" data-nacorr-preset data-na="132" data-glu="380">DKA 380</button>
+          <button type="button" class="preset-btn" data-nacorr-preset data-na="126" data-glu="820">HHS 820</button>
+          <button type="button" class="preset-btn" data-nacorr-preset data-na="138" data-glu="700">Occult ↑Na</button>
+          <button type="button" class="preset-btn" data-nacorr-preset data-na="140" data-glu="95">Normal</button>
+        </div>
+
+        <form id="nacorr-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="field-group">
+            <div class="field-header">
+              <label for="nacorr-na" class="field-label">Measured sodium (Na⁺)</label>
+              <span class="field-ref">mEq/L</span>
+            </div>
+            <input id="nacorr-na" type="text" inputmode="decimal" class="field-input" value="132">
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="nacorr-glu" class="field-label">Serum glucose</label>
+              <span class="field-ref">Ref.: 70–100 mg/dL</span>
+            </div>
+            <div class="input-unit-row">
+              <input id="nacorr-glu" type="text" inputmode="decimal" class="field-input" value="380">
+              <label for="nacorr-glu-unit" class="sr-only">Glucose unit</label>
+              <select id="nacorr-glu-unit" class="field-unit-select">
+                <option value="mg_dl" selected>mg/dL</option>
+                <option value="mmol_l">mmol/L</option>
+              </select>
+            </div>
+            <p class="field-hint">Equivalent: <span id="nacorr-glu-conv" class="mono">—</span></p>
+          </div>
+          <p id="nacorr-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="result-primary">
+          <div class="result-label">Corrected Sodium (Na⁺)</div>
+          <div class="result-value-row">
+            <span id="nacorr-value" class="result-value">136.5</span>
+            <span class="result-unit">mEq/L</span>
+          </div>
+          <div id="nacorr-src" class="result-ref"></div>
+          <span id="nacorr-badge" class="status-badge status-badge--ok"></span>
+          <p id="nacorr-desc" class="field-hint" style="margin-top:0.65rem;"></p>
+        </div>
+
+        <div class="oph-metrics-grid" style="margin-top:1rem;">
+          <div class="oph-metric">
+            <span class="oph-metric__label">Katz (1973) · +1.6</span>
+            <span id="nacorr-katz" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Typical 100–400 mg/dL</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Hillier (1999) · +2.4</span>
+            <span id="nacorr-hillier" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Preferred > 400 mg/dL</span>
+          </div>
+        </div>
+
+        <div class="formula-box" style="margin-top:1rem;">
+          <div class="formula-box__label">Comparison</div>
+          <code id="nacorr-formula-live" class="formula-box__code"></code>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="nacorr-copy" class="btn btn--secondary" data-copy-label>Copy result</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>Why glucose lowers measured sodium</h2>
+        <p>Hyperglycemia draws intracellular water into the extracellular compartment, diluting serum Na⁺ (translocational hyponatremia).</p>
+        <p><code>Katz: Na⁺ + 1.6 × ((Glucose − 100) / 100)</code> · <code>Hillier: Na⁺ + 2.4 × ((Glucose − 100) / 100)</code> (preferred when glucose &gt; 400 mg/dL).</p>
+      
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool. Follow serial serum sodium closely during fluid and insulin therapy.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#internal-milieu" class="btn btn--secondary">← Back to Internal Milieu</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational calculators for ophthalmology, pediatrics, internal milieu, and internal medicine. They do not replace clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/medio-interno.js" defer></script>
+</body>
+</html>

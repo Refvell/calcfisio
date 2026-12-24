@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://calcfisio.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/acerca-de</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/acerca-de" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/acerca-de" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/aviso-medico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/aviso-medico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/medical-disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/aviso-medico" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadora-osmolaridad-plasmatica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadora-osmolaridad-plasmatica/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/plasma-osmolarity-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadora-osmolaridad-plasmatica/" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/anion-gap</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/anion-gap" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/anion-gap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/anion-gap" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/clearance-creatinina-cockcroft-gault</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/clearance-creatinina-cockcroft-gault" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cockcroft-gault-creatinine-clearance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/clearance-creatinina-cockcroft-gault" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/conversor-agudeza-visual</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/conversor-agudeza-visual" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/visual-acuity-converter" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/conversor-agudeza-visual" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/osdi-dry-eye-questionnaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/deficit-agua-libre</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/deficit-agua-libre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/free-water-deficit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/deficit-agua-libre" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/descenso-corticoides-topicos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/descenso-corticoides-topicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/steroid-taper-schedule" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/descenso-corticoides-topicos" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/distancia-vertice</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/distancia-vertice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/vertex-distance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/distancia-vertice" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/dosis-hidroxicloroquina</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/hydroxychloroquine-dosing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/dosis-pediatrica-peso</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/dosis-pediatrica-peso" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/pediatric-weight-dosing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/dosis-pediatrica-peso" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/glaucoma-staging-hpa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/fena-feurea" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/egfr-ckd-epi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/gasto-cardiaco</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/gasto-cardiaco" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cardiac-output-index" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/gasto-cardiaco" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/intervalo-qtc</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/intervalo-qtc" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/corrected-qt-qtc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/intervalo-qtc" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/percentiles-pediatricos-oms</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/percentiles-pediatricos-oms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/percentiles-pediatricos-oms" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/pio-corregida-paquimetria</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/pio-corregida-paquimetria" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cct-adjusted-iop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/pio-corregida-paquimetria" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/presion-arterial-media</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/presion-arterial-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/mean-arterial-pressure" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/presion-arterial-media" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/prueba-farnsworth-d15</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/farnsworth-d15-test" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/sodio-corregido-glucemia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/sodio-corregido-glucemia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/corrected-sodium" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/sodio-corregido-glucemia" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/calculadoras/transposicion-cilindros</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/transposicion-cilindros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cylinder-transposition" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/transposicion-cilindros" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/contacto" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/privacidad</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/privacidad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/privacidad" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/acerca-de" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/acerca-de" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/anion-gap</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/anion-gap" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/anion-gap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/anion-gap" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/cardiac-output-index</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/gasto-cardiaco" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cardiac-output-index" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/gasto-cardiaco" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/cct-adjusted-iop</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/pio-corregida-paquimetria" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cct-adjusted-iop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/pio-corregida-paquimetria" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/cockcroft-gault-creatinine-clearance</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/clearance-creatinina-cockcroft-gault" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cockcroft-gault-creatinine-clearance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/clearance-creatinina-cockcroft-gault" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/corrected-qt-qtc</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/intervalo-qtc" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/corrected-qt-qtc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/intervalo-qtc" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/corrected-sodium</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/sodio-corregido-glucemia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/corrected-sodium" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/sodio-corregido-glucemia" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/cylinder-transposition</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/transposicion-cilindros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cylinder-transposition" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/transposicion-cilindros" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/egfr-ckd-epi</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/egfr-ckd-epi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/filtrado-glomerular-ckd-epi" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/farnsworth-d15-test</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/farnsworth-d15-test" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/prueba-farnsworth-d15" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/fena-feurea</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/fena-feurea" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/excrecion-fraccional-sodio-fena" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/free-water-deficit</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/deficit-agua-libre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/free-water-deficit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/deficit-agua-libre" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/glaucoma-staging-hpa</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/glaucoma-staging-hpa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/hydroxychloroquine-dosing</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/hydroxychloroquine-dosing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/dosis-hidroxicloroquina" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/mean-arterial-pressure</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/presion-arterial-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/mean-arterial-pressure" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/presion-arterial-media" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/osdi-dry-eye-questionnaire</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/osdi-dry-eye-questionnaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/pediatric-weight-dosing</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/dosis-pediatrica-peso" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/pediatric-weight-dosing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/dosis-pediatrica-peso" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/steroid-taper-schedule</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/descenso-corticoides-topicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/steroid-taper-schedule" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/descenso-corticoides-topicos" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/vertex-distance</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/distancia-vertice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/vertex-distance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/distancia-vertice" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/visual-acuity-converter</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/conversor-agudeza-visual" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/visual-acuity-converter" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/conversor-agudeza-visual" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/percentiles-pediatricos-oms" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/percentiles-pediatricos-oms" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/contacto" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/medical-disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/aviso-medico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/medical-disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/aviso-medico" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/plasma-osmolarity-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadora-osmolaridad-plasmatica/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/plasma-osmolarity-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadora-osmolaridad-plasmatica/" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://calcfisio.com/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calcfisio.com/privacidad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://calcfisio.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calcfisio.com/privacidad" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

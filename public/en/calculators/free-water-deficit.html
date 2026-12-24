@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Water Deficit Calculator for Hypernatremia | CalcFisio</title>
+  <meta name="description" content="Calculate free water deficit (L and mL) from serum sodium, body weight, and TBW factor with an educational chronic correction rate.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/free-water-deficit">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/deficit-agua-libre">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/free-water-deficit">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/deficit-agua-libre">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Free Water Deficit Calculator for Hypernatremia | CalcFisio">
+  <meta property="og:description" content="Calculate free water deficit (L and mL) from serum sodium, body weight, and TBW factor with an educational chronic correction rate.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/free-water-deficit">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Free Water Deficit",
+  "url": "https://calcfisio.com/en/calculators/free-water-deficit",
+  "inLanguage": "en",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Internal Milieu"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu" aria-current="page">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/deficit-agua-libre.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#internal-milieu">Internal Milieu</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Free Water Deficit</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Free Water Deficit</h1>
+      <p class="page-header__lead">Estimate water replacement needed to reach target serum sodium along with a safe chronic hypernatremia pace check.</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="Free water deficit calculator">
+      <div class="panel">
+        <h2 class="panel__title">Patient parameters</h2>
+        <p class="panel__subtitle">Estimates current free water deficit in hypernatremia.</p>
+
+        <div class="preset-bar" role="group" aria-label="Examples">
+          <span class="preset-bar__label">Examples</span>
+          <button type="button" class="preset-btn" data-fwd-preset data-na="158" data-target="140" data-wt="65" data-profile="elderly_female">Elderly F 158</button>
+          <button type="button" class="preset-btn" data-fwd-preset data-na="152" data-target="140" data-wt="75" data-profile="adult_male">Adult M 152</button>
+          <button type="button" class="preset-btn" data-fwd-preset data-na="166" data-target="140" data-wt="70" data-profile="elderly_male">Severe 166</button>
+        </div>
+
+        <form id="fwd-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="fwd-na" class="field-label">Current Na⁺</label>
+              <input id="fwd-na" type="text" inputmode="decimal" class="field-input" value="156">
+              <p class="field-hint">mEq/L</p>
+            </div>
+            <div class="field-group">
+              <label for="fwd-target" class="field-label">Target Na⁺</label>
+              <input id="fwd-target" type="text" inputmode="decimal" class="field-input" value="140">
+              <p class="field-hint">130–150 mEq/L</p>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="fwd-weight" class="field-label">Body weight</label>
+            <div class="input-unit-row">
+              <input id="fwd-weight" type="text" inputmode="decimal" class="field-input" value="70">
+              <label for="fwd-weight-unit" class="sr-only">Weight unit</label>
+              <select id="fwd-weight-unit" class="field-unit-select">
+                <option value="kg" selected>kg</option>
+                <option value="lb">lb</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="fwd-profile" class="field-label">TBW profile (factor)</label>
+            <select id="fwd-profile" class="field-input">
+              <option value="adult_male" selected>Adult male (0.60)</option>
+              <option value="adult_female">Adult female (0.50)</option>
+              <option value="elderly_male">Elderly male (0.50)</option>
+              <option value="elderly_female">Elderly female (0.45)</option>
+              <option value="child">Child (0.60)</option>
+            </select>
+          </div>
+          <p id="fwd-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="result-primary">
+          <div class="result-label">Free Water Deficit</div>
+          <div class="result-value-row">
+            <span id="fwd-value" class="result-value">4.80</span>
+            <span class="result-unit">L</span>
+          </div>
+          <div class="result-ref"><span id="fwd-ml">4800 mL</span></div>
+          <span id="fwd-badge" class="status-badge status-badge--warn"></span>
+          <p id="fwd-desc" class="field-hint" style="margin-top:0.65rem;"></p>
+        </div>
+
+        <div class="oph-metrics-grid oph-metrics-grid--3" style="margin-top:1rem;">
+          <div class="oph-metric">
+            <span class="oph-metric__label">Est. TBW</span>
+            <span id="fwd-tbw" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Weight × factor</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Min. safe time</span>
+            <span id="fwd-hours" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">≤ 10 mEq/L / 24h</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">Avg. hourly rate</span>
+            <span id="fwd-rate" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Deficit only</span>
+          </div>
+        </div>
+
+        <div class="formula-box" style="margin-top:1rem;">
+          <div class="formula-box__label">Substitution</div>
+          <code id="fwd-formula-live" class="formula-box__code"></code>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="fwd-copy" class="btn btn--secondary" data-copy-label>Copy result</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>Formula</h2>
+        <p><code>Deficit (L) = TBW × ((Current Na⁺ / Target Na⁺) − 1)</code></p>
+        <p>Typical TBW fractions: adult male <strong>0.60</strong>, adult female / elderly male <strong>0.50</strong>, elderly female <strong>0.45</strong>, child <strong>0.60</strong>.</p>
+      
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool. Ongoing losses are not included; limit chronic correction to ≤ 10 mEq/L per 24 h and recheck Na⁺ frequently.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#internal-milieu" class="btn btn--secondary">← Back to Internal Milieu</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational calculators for ophthalmology, pediatrics, internal milieu, and internal medicine. They do not replace clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/medio-interno.js" defer></script>
+</body>
+</html>

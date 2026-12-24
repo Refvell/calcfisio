@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glaucoma Staging Calculator (Hodapp-Parrish-Anderson) | CalcFisio</title>
+  <meta name="description" content="Classify visual field glaucoma severity (Early, Moderate, Severe) using Hodapp-Parrish-Anderson criteria for 24-2 and 30-2 perimetry.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/glaucoma-staging-hpa">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/glaucoma-staging-hpa">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/estadificacion-glaucoma-hpa">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Glaucoma Staging Calculator (Hodapp-Parrish-Anderson) | CalcFisio">
+  <meta property="og:description" content="Classify visual field glaucoma severity (Early, Moderate, Severe) using Hodapp-Parrish-Anderson criteria for 24-2 and 30-2 perimetry.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/glaucoma-staging-hpa">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Glaucoma Staging (Hodapp-Parrish-Anderson)",
+    "url": "https://calcfisio.com/en/calculators/glaucoma-staging-hpa",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Ophthalmology"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="glaucoma-hpa">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categories">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/estadificacion-glaucoma-hpa.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Glaucoma (HPA)</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Glaucoma Staging (Hodapp-Parrish-Anderson)</h1>
+      <p class="page-header__lead">Evaluate all 4 HPA criteria on 24-2 or 30-2 visual fields: MD, pattern deviation points (&lt;5% and &lt;1%), and central 5° fixation sensitivity.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="HPA glaucoma staging calculator">
+      <div class="panel">
+        <h2 class="panel__title">Visual field parameters</h2>
+        <div class="oph-tabs" role="group" aria-label="Test pattern">
+          <button type="button" class="oph-tab" data-hpa-prog="24-2" aria-pressed="true">24-2 (52 pts)</button>
+          <button type="button" class="oph-tab" data-hpa-prog="30-2" aria-pressed="false">30-2 (76 pts)</button>
+        </div>
+
+        <div class="calc-form" style="margin-top:0.85rem;">
+          <div class="oph-two-col">
+            <div class="field-group">
+              <label for="hpa-md" class="field-label">MD (dB)</label>
+              <input id="hpa-md" type="text" inputmode="decimal" class="field-input" value="-3.2">
+            </div>
+            <div class="field-group">
+              <label for="hpa-psd" class="field-label">PSD (dB, opt.)</label>
+              <input id="hpa-psd" type="text" inputmode="decimal" class="field-input" value="3.1">
+            </div>
+            <div class="field-group">
+              <label for="hpa-p5" class="field-label">Points p &lt; 5% (PD)</label>
+              <input id="hpa-p5" type="text" inputmode="numeric" class="field-input" value="6">
+            </div>
+            <div class="field-group">
+              <label for="hpa-p1" class="field-label">Points p &lt; 1% (PD)</label>
+              <input id="hpa-p1" type="text" inputmode="numeric" class="field-input" value="2">
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Central 5° sensitivity points</span>
+            <div class="oph-checklist">
+              <label class="oph-check-item"><input type="radio" name="hpa-c5" value="none" checked><div><strong>No point &lt; 15 dB</strong><span>Central fixation spared</span></div></label>
+              <label class="oph-check-item"><input type="radio" name="hpa-c5" value="one_hemi_lt15"><div><strong>&lt; 15 dB in 1 hemifield</strong><span>At least Moderate</span></div></label>
+              <label class="oph-check-item"><input type="radio" name="hpa-c5" value="both_hemi_lt15"><div><strong>&lt; 15 dB in both hemifields</strong><span>Classifies as Severe</span></div></label>
+              <label class="oph-check-item"><input type="radio" name="hpa-c5" value="any_le0"><div><strong>Any point ≤ 0 dB</strong><span>Classifies as Severe</span></div></label>
+            </div>
+          </div>
+
+          <p id="hpa-error" class="field-message field-message--error" role="alert" hidden></p>
+
+          <div class="presets">
+            <span class="presets__label">Examples:</span>
+            <button type="button" class="preset-btn" data-hpa-preset="early">Early</button>
+            <button type="button" class="preset-btn" data-hpa-preset="moderate">Moderate</button>
+            <button type="button" class="preset-btn" data-hpa-preset="severe">Severe</button>
+            <button type="button" class="preset-btn" data-hpa-preset="central_trap">Mild MD + 0 dB central</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">HPA Stage</span>
+              <span id="hpa-badge" class="status-badge" data-status="normal">Early</span>
+            </div>
+            <div id="hpa-out-stage" class="oph-rx-display">—</div>
+            <p id="hpa-drivers" class="result-ref">—</p>
+          </div>
+
+          <div class="oph-table-wrap">
+            <table class="oph-table">
+              <thead><tr><th>Criterion</th><th>Value</th><th>Stage</th></tr></thead>
+              <tbody id="hpa-table-body"></tbody>
+            </table>
+          </div>
+
+          <p id="hpa-psd-note" class="clinical-note" hidden></p>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copy staging</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>Worst-criterion rule</h2>
+        <p>Under Hodapp-Parrish-Anderson staging, the final category is always dictated by the <strong>most severe criterion present</strong>. Even a mild MD (−4.0 dB) with a single central 5° point ≤ 0 dB is staged as <strong>Severe</strong> due to fixation threat.</p>
+      </section>
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Intended for reliable visual fields with confirmed glaucoma. Always interpret alongside optic nerve exam and OCT RNFL.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational physiology and ophthalmology calculators. They do not replace clinical judgment or a licensed eye exam.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-clinical.js" defer></script>
+</body>
+</html>

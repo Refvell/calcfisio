@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Acuity Converter: Tenths (x/10), Snellen, Decimal, LogMAR &amp; Jaeger | CalcFisio</title>
+  <meta name="description" content="Instantly convert visual acuity between Tenths (10/10, 9/10, 8/10), Snellen (20/20 ft and 6/6 m), Decimal, LogMAR, Jaeger, and ETDRS letters.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/visual-acuity-converter">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/conversor-agudeza-visual">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/visual-acuity-converter">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/conversor-agudeza-visual">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Visual Acuity Converter: Tenths (x/10), Snellen, Decimal, LogMAR &amp; Jaeger | CalcFisio">
+  <meta property="og:description" content="Instantly convert visual acuity between Tenths (10/10, 9/10, 8/10), Snellen (20/20 ft and 6/6 m), Decimal, LogMAR, Jaeger, and ETDRS letters.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/visual-acuity-converter">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Visual Acuity Converter",
+    "url": "https://calcfisio.com/en/calculators/visual-acuity-converter",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Ophthalmology"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="visual-acuity">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categories">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/conversor-agudeza-visual.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Visual acuity</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Visual Acuity Converter</h1>
+      <p class="page-header__lead">Instant equivalence between Tenths (x/10), Snellen (20/20 ft and 6/6 m), Decimal, LogMAR, estimated ETDRS letters, and near-vision Jaeger notation.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="Visual acuity converter">
+      <div class="panel">
+        <h2 class="panel__title">Input notation</h2>
+        <p class="panel__subtitle">Choose a format or click any row in the reference chart below.</p>
+        <div class="oph-tabs" role="group" aria-label="Visual acuity format">
+          <button type="button" class="oph-tab" data-va-mode="tenths" aria-pressed="false">Tenths (x/10)</button>
+          <button type="button" class="oph-tab" data-va-mode="snellen_ft" aria-pressed="true">Snellen (20/x)</button>
+          <button type="button" class="oph-tab" data-va-mode="snellen_m" aria-pressed="false">Snellen (6/x)</button>
+          <button type="button" class="oph-tab" data-va-mode="decimal" aria-pressed="false">Decimal</button>
+          <button type="button" class="oph-tab" data-va-mode="logmar" aria-pressed="false">LogMAR</button>
+          <button type="button" class="oph-tab" data-va-mode="jaeger" aria-pressed="false">Jaeger</button>
+        </div>
+
+        <div class="calc-form" style="margin-top:1rem;">
+          <div class="field-group" data-va-group="tenths" hidden>
+            <label for="va-tenths" class="field-label">Tenths out of 10 (e.g., 9/10 = 0.90)</label>
+            <div class="input-unit-row">
+              <input id="va-tenths" type="text" inputmode="decimal" class="field-input" value="9" placeholder="e.g., 9">
+              <span class="field-unit-select" style="display:flex;align-items:center;">/ 10</span>
+            </div>
+            <div class="presets" style="margin-top:0.55rem;">
+              <span class="presets__label">Tenths:</span>
+              <button type="button" class="preset-btn" data-va-tenths-preset="10">10/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="9">9/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="8">8/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="7">7/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="6">6/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="5">5/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="4">4/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="3">3/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="2">2/10</button>
+              <button type="button" class="preset-btn" data-va-tenths-preset="1">1/10</button>
+            </div>
+          </div>
+
+          <div class="field-group" data-va-group="snellen">
+            <label for="va-den" class="field-label">Snellen fraction</label>
+            <div class="oph-two-col">
+              <input id="va-num" type="text" inputmode="decimal" class="field-input" value="20" aria-label="Snellen numerator">
+              <input id="va-den" type="text" inputmode="decimal" class="field-input" value="20" aria-label="Snellen denominator">
+            </div>
+          </div>
+
+          <div class="field-group" data-va-group="decimal" hidden>
+            <label for="va-decimal" class="field-label">Decimal acuity</label>
+            <input id="va-decimal" type="text" inputmode="decimal" class="field-input" value="1.00" placeholder="e.g., 0.90">
+          </div>
+
+          <div class="field-group" data-va-group="logmar" hidden>
+            <label for="va-logmar" class="field-label">LogMAR value</label>
+            <input id="va-logmar" type="text" inputmode="decimal" class="field-input" value="0.00" placeholder="e.g., 0.30">
+          </div>
+
+          <div class="field-group" data-va-group="jaeger" hidden>
+            <label for="va-jaeger" class="field-label">Jaeger notation (near ~35–40 cm)</label>
+            <select id="va-jaeger" class="oph-input-select">
+              <option value="J1+">J1+ (≈ 20/20)</option>
+              <option value="J1">J1 (≈ 20/25)</option>
+              <option value="J2">J2 (≈ 20/30)</option>
+              <option value="J3">J3 (≈ 20/40)</option>
+              <option value="J4">J4 (≈ 20/45)</option>
+              <option value="J5">J5 (≈ 20/50)</option>
+              <option value="J6">J6 (≈ 20/60)</option>
+              <option value="J7">J7 (≈ 20/70)</option>
+              <option value="J8">J8 (≈ 20/80)</option>
+              <option value="J10">J10 (≈ 20/100)</option>
+              <option value="J12">J12 (≈ 20/125)</option>
+              <option value="J14">J14 (≈ 20/160)</option>
+              <option value="J16">J16 (≈ 20/200)</option>
+            </select>
+          </div>
+
+          <p id="va-error" class="field-message field-message--error" role="alert" hidden></p>
+
+          <div class="presets">
+            <span class="presets__label">Snellen presets:</span>
+            <button type="button" class="preset-btn" data-va-preset="15">20/15</button>
+            <button type="button" class="preset-btn" data-va-preset="20">20/20</button>
+            <button type="button" class="preset-btn" data-va-preset="25">20/25</button>
+            <button type="button" class="preset-btn" data-va-preset="40">20/40</button>
+            <button type="button" class="preset-btn" data-va-preset="70">20/70</button>
+            <button type="button" class="preset-btn" data-va-preset="100">20/100</button>
+            <button type="button" class="preset-btn" data-va-preset="200">20/200</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Converted equivalents</span>
+              <span id="va-badge" class="status-badge" data-status="normal">Normal vision</span>
+            </div>
+            <div class="oph-metric" style="margin-top:0.35rem;margin-bottom:0.55rem;border-color:var(--accent);background:var(--accent-soft);">
+              <span class="oph-metric__label">Tenths (x/10 clinical scale)</span>
+              <span id="va-out-tenths" class="oph-metric__val" style="font-size:1.5rem;">10/10</span>
+            </div>
+            <div class="oph-metrics-grid oph-metrics-grid--3">
+              <div class="oph-metric"><span class="oph-metric__label">Snellen (ft)</span><span id="va-out-ft" class="oph-metric__val">20/20</span></div>
+              <div class="oph-metric"><span class="oph-metric__label">Snellen (m)</span><span id="va-out-m" class="oph-metric__val">6/6</span></div>
+              <div class="oph-metric"><span class="oph-metric__label">Decimal</span><span id="va-out-dec" class="oph-metric__val">1.00</span></div>
+              <div class="oph-metric"><span class="oph-metric__label">LogMAR</span><span id="va-out-log" class="oph-metric__val">0.00</span></div>
+              <div class="oph-metric"><span class="oph-metric__label">Approx. Jaeger</span><span id="va-out-jaeger" class="oph-metric__val">J1+</span></div>
+              <div class="oph-metric"><span class="oph-metric__label">ETDRS / MAR</span><span class="oph-metric__val"><span id="va-out-etdrs">85 letters</span></span><span class="oph-metric__hint">MAR: <span id="va-out-mar">1.00′</span></span></div>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copy conversions</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-top:1.5rem;" aria-label="Visual acuity conversion table">
+      <h2 class="panel__title">Clinical equivalence chart (click any row to load)</h2>
+      <div class="oph-table-wrap" style="margin-top:0.75rem;">
+        <table class="oph-table">
+          <thead>
+            <tr><th>Tenths</th><th>Snellen (ft)</th><th>Snellen (m)</th><th>Decimal</th><th>LogMAR</th><th>Approx. Jaeger</th></tr>
+          </thead>
+          <tbody id="va-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>How are visual acuity scales converted?</h2>
+        <p>All distance acuity notations express the same optical threshold: the minimum angle of resolution (MAR, in arcminutes).</p>
+        <ul class="oph-steps-compact">
+          <li><strong>Tenths (x/10):</strong> European and Latin American clinical notation equivalent to decimal acuity times 10 (e.g., <code>9/10 = 0.90 ≈ 20/22</code>, <code>10/10 = 1.00 = 20/20</code>).</li>
+          <li><strong>Decimal:</strong> direct ratio of the Snellen fraction (e.g., <code>20/40 = 0.50</code>).</li>
+          <li><strong>LogMAR:</strong> <code>−log₁₀(Decimal)</code> or <code>log₁₀(denominator / numerator)</code>. Lower numbers mean better vision (<code>0.00 = 20/20</code>).</li>
+          <li><strong>Estimated ETDRS letters:</strong> <code>85 − 50 × LogMAR</code> (5 letters per 0.10 LogMAR line).</li>
+          <li><strong>Jaeger:</strong> historic near-reading notation without universal standardization; values reflect typical 35–40 cm clinical equivalence.</li>
+        </ul>
+      </section>
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Jaeger print sizes vary slightly across manufacturers and testing distances (35–40 cm). Always verify against the physical reading card used in clinic.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational physiology and ophthalmology calculators. They do not replace clinical judgment or a licensed eye exam.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-optics.js" defer></script>
+</body>
+</html>

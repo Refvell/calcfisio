@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHO Pediatric Growth Percentiles (0–19 y) — Weight, Height, BMI &amp; HC | CalcFisio</title>
+  <meta name="description" content="Free WHO 2006/2007 pediatric growth percentile and Z-score calculator using official LMS tables: weight-for-age, length/height-for-age, BMI-for-age, head circumference, and weight-for-length/height with interactive SVG charts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/percentiles-pediatricos-oms">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/percentiles-pediatricos-oms">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="WHO Pediatric Growth Percentiles (0–19 y) — Weight, Height, BMI &amp; HC | CalcFisio">
+  <meta property="og:description" content="Free WHO 2006/2007 pediatric growth percentile and Z-score calculator using official LMS tables: weight-for-age, length/height-for-age, BMI-for-age, head circumference, and weight-for-length/height with interactive SVG charts.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "WHO Pediatric Growth Percentiles",
+  "url": "https://calcfisio.com/en/calculators/who-pediatric-growth-percentiles",
+  "inLanguage": "en",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Pediatrics"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/en/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Medical specialties">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics" aria-current="page">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/percentiles-pediatricos-oms.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#pediatrics">Pediatrics</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">WHO Growth Percentiles</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">WHO Pediatric Growth Percentiles</h1>
+      <p class="page-header__lead">Compute exact percentiles, Z-scores, and interactive SVG growth charts using official WHO 2006 (0–5 y) and WHO 2007 (5–19 y) LMS reference tables.</p>
+    </header>
+
+    
+    <section class="ped-layout" aria-label="WHO pediatric growth percentiles calculator">
+      <div class="panel">
+        <h2 class="panel__title">Patient measurements</h2>
+        <p class="panel__subtitle">Enter sex, age (or dates), and anthropometric measurements.</p>
+
+        <div class="preset-bar" role="group" aria-label="Clinical presets">
+          <span class="preset-bar__label">Presets</span>
+          <button type="button" class="preset-btn" data-ped-preset data-sex="boys" data-age-months="0" data-weight="3.35" data-height="49.9" data-hc="34.5">Newborn</button>
+          <button type="button" class="preset-btn" data-ped-preset data-sex="girls" data-age-months="6" data-weight="7.3" data-height="65.7" data-hc="42.2">6 mo girl</button>
+          <button type="button" class="preset-btn" data-ped-preset data-sex="boys" data-age-months="12" data-weight="9.65" data-height="75.7" data-hc="46.1">12 mo boy</button>
+          <button type="button" class="preset-btn" data-ped-preset data-sex="girls" data-age-months="48" data-weight="16.1" data-height="102.7" data-hc="49.5">4 y girl</button>
+          <button type="button" class="preset-btn" data-ped-preset data-sex="boys" data-age-months="120" data-weight="31.2" data-height="137.8" data-hc="">10 y boy</button>
+          <button type="button" class="preset-btn" data-ped-preset data-sex="girls" data-age-months="180" data-weight="52.1" data-height="159.8" data-hc="">15 y girl</button>
+        </div>
+
+        <form id="ped-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="field-group">
+            <span class="field-label">Biological sex</span>
+            <div class="segmented-control ped-sex-toggle" role="group" aria-label="Sex">
+              <button type="button" class="segmented-control__btn" data-ped-sex="boys" aria-pressed="true">Boy</button>
+              <button type="button" class="segmented-control__btn" data-ped-sex="girls" aria-pressed="false">Girl</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <span class="field-label">Age</span>
+              <div class="segmented-control ped-age-mode" role="group" aria-label="Age input mode">
+                <button type="button" class="segmented-control__btn" data-ped-age-mode="ym" aria-pressed="true">Years / mo</button>
+                <button type="button" class="segmented-control__btn" data-ped-age-mode="dates" aria-pressed="false">Dates</button>
+              </div>
+            </div>
+
+            <div id="ped-age-ym" class="oph-two-col">
+              <div>
+                <label for="ped-years" class="sr-only">Years</label>
+                <div class="ped-stepper ped-stepper--compact">
+                  <button type="button" class="ped-stepper__btn" data-ped-step="years" data-dir="-1" aria-label="Decrease years">−</button>
+                  <input id="ped-years" type="text" inputmode="decimal" class="field-input" value="1" placeholder="Years">
+                  <button type="button" class="ped-stepper__btn" data-ped-step="years" data-dir="1" aria-label="Increase years">+</button>
+                </div>
+                <p class="field-hint">Years (0–19)</p>
+              </div>
+              <div>
+                <label for="ped-months" class="sr-only">Months</label>
+                <div class="ped-stepper ped-stepper--compact">
+                  <button type="button" class="ped-stepper__btn" data-ped-step="months" data-dir="-1" aria-label="Decrease months">−</button>
+                  <input id="ped-months" type="text" inputmode="decimal" class="field-input" value="0" placeholder="Months">
+                  <button type="button" class="ped-stepper__btn" data-ped-step="months" data-dir="1" aria-label="Increase months">+</button>
+                </div>
+                <p class="field-hint">Months (0–11.9)</p>
+              </div>
+            </div>
+
+            <div id="ped-age-dates" class="ped-dates-stack" hidden>
+              <div>
+                <label for="ped-dob" class="field-hint">Birth date</label>
+                <input id="ped-dob" type="date" class="field-input">
+              </div>
+              <div>
+                <label for="ped-meas-date" class="field-hint">Measurement date</label>
+                <input id="ped-meas-date" type="date" class="field-input">
+              </div>
+            </div>
+
+            <p id="ped-age-summary" class="ped-age-summary"></p>
+            <p id="ped-error" class="field-message" role="alert" hidden></p>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="ped-weight" class="field-label">Weight</label>
+              <span class="field-ref">0–10 y WFA · 0–19 y BMI</span>
+            </div>
+            <div class="ped-stepper">
+              <button type="button" class="ped-stepper__btn" data-ped-step="weight" data-dir="-1" aria-label="Decrease weight">−</button>
+              <input id="ped-weight" type="text" inputmode="decimal" class="field-input" value="9.65" placeholder="e.g. 9.65">
+              <button type="button" class="ped-stepper__btn" data-ped-step="weight" data-dir="1" aria-label="Increase weight">+</button>
+              <label for="ped-weight-unit" class="sr-only">Weight unit</label>
+              <select id="ped-weight-unit" class="field-unit-select">
+                <option value="kg" selected>kg</option>
+                <option value="lb">lb</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="ped-height" class="field-label">Length / Height</label>
+              <span class="field-ref"><24m supine · ≥24m standing</span>
+            </div>
+            <div class="ped-stepper">
+              <button type="button" class="ped-stepper__btn" data-ped-step="height" data-dir="-1" aria-label="Decrease length or height">−</button>
+              <input id="ped-height" type="text" inputmode="decimal" class="field-input" value="75.7" placeholder="e.g. 75.7">
+              <button type="button" class="ped-stepper__btn" data-ped-step="height" data-dir="1" aria-label="Increase length or height">+</button>
+              <label for="ped-height-unit" class="sr-only">Length unit</label>
+              <select id="ped-height-unit" class="field-unit-select">
+                <option value="cm" selected>cm</option>
+                <option value="in">in</option>
+              </select>
+            </div>
+            <div class="field-header" style="margin-top:0.35rem;">
+              <label for="ped-posture" class="field-hint">Measured posture</label>
+              <select id="ped-posture" class="ped-select-compact">
+                <option value="auto" selected>Auto (WHO standard)</option>
+                <option value="recumbent">Recumbent length</option>
+                <option value="standing">Standing height</option>
+              </select>
+            </div>
+            <p id="ped-posture-note" class="ped-note" hidden></p>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="ped-hc" class="field-label">Head circumference</label>
+              <span class="field-ref">Optional (0–5 y)</span>
+            </div>
+            <div class="ped-stepper">
+              <button type="button" class="ped-stepper__btn" data-ped-step="hc" data-dir="-1" aria-label="Decrease head circumference">−</button>
+              <input id="ped-hc" type="text" inputmode="decimal" class="field-input" value="46.1" placeholder="e.g. 46.1">
+              <button type="button" class="ped-stepper__btn" data-ped-step="hc" data-dir="1" aria-label="Increase head circumference">+</button>
+              <label for="ped-hc-unit" class="sr-only">Head circumference unit</label>
+              <select id="ped-hc-unit" class="field-unit-select">
+                <option value="cm" selected>cm</option>
+                <option value="in">in</option>
+              </select>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="ped-results-stack">
+        <div id="ped-cards-mount" class="ped-indicators-grid" aria-live="polite"></div>
+
+        <div class="ped-chart-box">
+          <div class="ped-chart-toolbar">
+            <div class="ped-chart-tabs" role="group" aria-label="Growth chart indicator">
+              <button type="button" class="oph-tab" data-ped-chart="wfa" aria-pressed="true">Weight/Age</button>
+              <button type="button" class="oph-tab" data-ped-chart="lhfa" aria-pressed="false">Height/Age</button>
+              <button type="button" class="oph-tab" data-ped-chart="bfa" aria-pressed="false">BMI/Age</button>
+              <button type="button" class="oph-tab" data-ped-chart="hcfa" aria-pressed="false">Head Circ.</button>
+              <button type="button" class="oph-tab" data-ped-chart="wflh" aria-pressed="false">Weight/Length</button>
+            </div>
+
+            <div class="ped-chart-controls">
+              <div class="segmented-control" role="group" aria-label="Curve scale">
+                <button type="button" class="segmented-control__btn" data-ped-curve="percentiles" aria-pressed="true">Percentiles</button>
+                <button type="button" class="segmented-control__btn" data-ped-curve="zscore" aria-pressed="false">Z-scores</button>
+              </div>
+              <label for="ped-zoom" class="sr-only">Age window</label>
+              <select id="ped-zoom" class="ped-select-compact">
+                <option value="auto" selected>Auto range</option>
+                <option value="0-24">0–24 m</option>
+                <option value="0-60">0–5 y</option>
+                <option value="60-228">5–19 y</option>
+                <option value="full">Full range</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="ped-chart-mount"></div>
+
+          <div class="ped-actions-row">
+            <button type="button" id="ped-copy-summary" class="btn btn--secondary" data-copy-label>Copy summary</button>
+            <button type="button" id="ped-download-svg" class="btn btn--secondary">Download chart (SVG)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>How to interpret WHO percentiles and Z-scores</h2>
+        <p>Official WHO growth standards use the <strong>Box-Cox LMS method</strong> (power <em>L</em>, median <em>M</em>, and coefficient of variation <em>S</em>). Percentiles rank a child relative to healthy peers of the same sex and age, while <strong>Z-scores</strong> quantify distance in standard deviations (SD) from the median (<code>P50 = 0 SD</code>).</p>
+        <h3>Key clinical rules by age</h3>
+        <ul>
+          <li><strong>Length vs. standing height (24-month switch):</strong> children under 24 months are measured supine (length), and children ≥ 24 months standing (height). WHO applies a <strong>0.7 cm</strong> posture adjustment when the opposite method is recorded.</li>
+          <li><strong>Weight-for-age (0–10 years):</strong> WHO stops WFA at 10 years because pubertal timing widens weight-by-age spread; use <strong>BMI-for-age</strong> for ages 10–19 years.</li>
+          <li><strong>Head circumference (0–5 years):</strong> WHO 2006 covers birth to 60 months (&lt; −2 SD microcephaly; &gt; +2 SD macrocephaly).</li>
+          <li><strong>Extreme tails (|Z| &gt; 3 SD):</strong> restricted linear SD23 extrapolation matches the official WHO <code>anthro</code> and <code>anthroplus</code> packages.</li>
+        </ul>
+      
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool using official WHO 2006/2007 LMS standards for term infants and children. Always interpret growth trends longitudinally with a pediatrician; use dedicated charts for preterm infants or specific syndromes.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#pediatrics" class="btn btn--secondary">← Back to Pediatrics</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational calculators for physiology, pediatrics, ophthalmology, and internal medicine. They do not replace clinical judgment.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/who-lms-data.js" defer></script>
+  <script src="/assets/js/pediatria-percentiles.js" defer></script>
+</body>
+</html>

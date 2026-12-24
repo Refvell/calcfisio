@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuestionario OSDI de Ojo Seco Interactivo (Puntaje Automático) | CalcFisio</title>
+  <meta name="description" content="Completá las 12 preguntas del índice OSDI (Ocular Surface Disease Index) con exclusión automática de N/A, subescalas y severidad.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/osdi-dry-eye-questionnaire">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Cuestionario OSDI de Ojo Seco Interactivo (Puntaje Automático) | CalcFisio">
+  <meta property="og:description" content="Completá las 12 preguntas del índice OSDI (Ocular Surface Disease Index) con exclusión automática de N/A, subescalas y severidad.">
+  <meta property="og:url" content="https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Cuestionario de Ojo Seco (OSDI)",
+    "url": "https://calcfisio.com/calculadoras/cuestionario-ojo-seco-osdi",
+    "inLanguage": "es",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Oftalmología"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="osdi-dry-eye">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categorías">
+          <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#oftalmologia" aria-current="page">Oftalmología</a></li>
+            <li><a href="/#pediatria">Pediatría</a></li>
+            <li><a href="/#medio-interno">Medio Interno</a></li>
+            <li><a href="/#clinica">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/calculators/osdi-dry-eye-questionnaire.html" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/#oftalmologia">Oftalmología</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Ojo seco (OSDI)</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Cuestionario de Ojo Seco (OSDI)</h1>
+      <p class="page-header__lead">Evaluación interactiva de las 12 preguntas del índice de enfermedad de la superficie ocular (OSDI), excluyendo respuestas N/A del denominador en tiempo real.</p>
+    </header>
+
+    <section class="calc-layout oph-layout-wide" aria-label="Cuestionario OSDI de ojo seco">
+      <div class="panel">
+        <div class="result-card__head" style="margin-bottom:0.75rem;">
+          <div>
+            <h2 class="panel__title">Última semana: frecuencia de síntomas</h2>
+            <p class="panel__subtitle">0 Nunca · 1 A veces · 2 La mitad · 3 Casi siempre · 4 Siempre</p>
+          </div>
+        </div>
+        <div class="presets" style="margin-bottom:1rem;">
+          <span class="presets__label">Demos:</span>
+          <button type="button" class="preset-btn" data-osdi-preset="normal">Normal</button>
+          <button type="button" class="preset-btn" data-osdi-preset="mild">Leve</button>
+          <button type="button" class="preset-btn" data-osdi-preset="moderate">Moderado</button>
+          <button type="button" class="preset-btn" data-osdi-preset="severe">Severo</button>
+          <button type="button" class="preset-btn" id="osdi-clear">Limpiar</button>
+        </div>
+        <div id="osdi-questions"></div>
+      </div>
+
+      <div class="panel" aria-live="polite" style="align-self:start; position:sticky; top:84px;">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head">
+              <span class="result-card__label">Puntaje OSDI</span>
+              <span id="osdi-badge" class="status-badge" data-status="normal">Normal</span>
+            </div>
+            <div class="result-card__value-row">
+              <span id="osdi-out-score" class="result-value">—</span>
+              <span class="result-unit">/ 100</span>
+            </div>
+            <p class="result-ref">0–12 Normal · 13–22 Leve · 23–32 Moderado · 33–100 Severo</p>
+          </div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Fórmula aplicada</div>
+            <div id="osdi-formula" class="formula-box__calc">—</div>
+          </div>
+
+          <div class="oph-bars">
+            <div class="oph-bar-row"><span class="oph-bar-row__label">A · Síntomas</span><div class="oph-bar-row__track"><div id="osdi-bar-a" class="oph-bar-row__fill" style="width:0%"></div></div><span id="osdi-val-a" class="oph-bar-row__val">—</span></div>
+            <div class="oph-bar-row"><span class="oph-bar-row__label">B · Función</span><div class="oph-bar-row__track"><div id="osdi-bar-b" class="oph-bar-row__fill" style="width:0%"></div></div><span id="osdi-val-b" class="oph-bar-row__val">—</span></div>
+            <div class="oph-bar-row"><span class="oph-bar-row__label">C · Ambiente</span><div class="oph-bar-row__track"><div id="osdi-bar-c" class="oph-bar-row__fill" style="width:0%"></div></div><span id="osdi-val-c" class="oph-bar-row__val">—</span></div>
+          </div>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copiar puntaje</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>Cálculo oficial del índice OSDI</h2>
+        <p>El puntaje se calcula como <code>OSDI = (Suma × 25) / N</code>, donde <code>N</code> es únicamente el número de preguntas respondidas (0 a 4), excluyendo automáticamente las marcadas como <strong>N/A</strong> en las subescalas B y C.</p>
+      </section>
+      <aside class="disclaimer">
+        <strong>Aviso educativo:</strong> El puntaje OSDI cuantifica síntomas subjetivos y debe complementarse con examen de la superficie ocular (BUT, tinción, osmolaridad lagrimal).
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/#oftalmologia" class="btn btn--secondary">← Volver al catálogo de Oftalmología</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Calculadoras de fisiología y oftalmología con fines educativos. No reemplazan la evaluación ni el criterio profesional.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="/#oftalmologia">Oftalmología</a>
+          <a href="/#pediatria">Pediatría</a>
+          <a href="/#medio-interno">Medio Interno</a>
+          <a href="/#clinica">Clínica Médica</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-clinical.js" defer></script>
+</body>
+</html>

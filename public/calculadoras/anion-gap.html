@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Anion Gap (Brecha Aniónica), Figge y Delta-Delta | CalcFisio</title>
+  <meta name="description" content="Calculá el Anion Gap sérico corregido por albúmina (fórmula de Figge) y la relación Delta-Delta para trastornos ácido-base mixtos.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/calculadoras/anion-gap">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/anion-gap">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/anion-gap">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/anion-gap">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Calculadora de Anion Gap (Brecha Aniónica), Figge y Delta-Delta | CalcFisio">
+  <meta property="og:description" content="Calculá el Anion Gap sérico corregido por albúmina (fórmula de Figge) y la relación Delta-Delta para trastornos ácido-base mixtos.">
+  <meta property="og:url" content="https://calcfisio.com/calculadoras/anion-gap">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Anion Gap (Brecha Aniónica)",
+  "url": "https://calcfisio.com/calculadoras/anion-gap",
+  "inLanguage": "es",
+  "about": {
+    "@type": "MedicalSpecialty",
+    "name": "Medio Interno"
+  },
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CalcFisio",
+    "url": "https://calcfisio.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Especialidades médicas">
+          <ul class="nav-links">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#oftalmologia">Oftalmología</a></li>
+            <li><a href="/#pediatria">Pediatría</a></li>
+            <li><a href="/#medio-interno" aria-current="page">Medio Interno</a></li>
+            <li><a href="/#clinica">Clínica Médica</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <span class="lang-switch__item is-active" aria-current="true">ES</span>
+          <a href="/en/calculators/anion-gap.html" class="lang-switch__item" hreflang="en" lang="en" title="View in English">EN</a>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/#medio-interno">Medio Interno</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Anion Gap (Brecha Aniónica)</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Anion Gap (Brecha Aniónica)</h1>
+      <p class="page-header__lead">Evaluá la brecha aniónica sérica, el ajuste por hipoalbuminemia (Figge) y el análisis Delta-Delta para detectar trastornos ácido-base mixtos.</p>
+    </header>
+
+    
+    <section class="calc-layout" aria-label="Calculadora de Anion Gap">
+      <div class="panel">
+        <h2 class="panel__title">Ionograma y albúmina</h2>
+        <p class="panel__subtitle">Incluye corrección de Figge por albúmina y relación Delta-Delta.</p>
+
+        <div class="preset-bar" role="group" aria-label="Ejemplos">
+          <span class="preset-bar__label">Ejemplos</span>
+          <button type="button" class="preset-btn" data-ag-preset data-na="140" data-cl="104" data-hco3="24" data-alb="4.0">Normal</button>
+          <button type="button" class="preset-btn" data-ag-preset data-na="136" data-cl="98" data-hco3="12" data-alb="4.0">CAD</button>
+          <button type="button" class="preset-btn" data-ag-preset data-na="138" data-cl="104" data-hco3="16" data-alb="2.0">Hipoalbuminemia</button>
+          <button type="button" class="preset-btn" data-ag-preset data-na="138" data-cl="90" data-hco3="22" data-alb="4.0">Mixta</button>
+        </div>
+
+        <form id="ag-form" class="calc-form" novalidate onsubmit="return false;">
+          <div class="oph-three-col">
+            <div class="field-group">
+              <label for="ag-na" class="field-label">Na⁺</label>
+              <input id="ag-na" type="text" inputmode="decimal" class="field-input" value="140">
+              <p class="field-hint">mEq/L</p>
+            </div>
+            <div class="field-group">
+              <label for="ag-cl" class="field-label">Cl⁻</label>
+              <input id="ag-cl" type="text" inputmode="decimal" class="field-input" value="104">
+              <p class="field-hint">mEq/L</p>
+            </div>
+            <div class="field-group">
+              <label for="ag-hco3" class="field-label">HCO₃⁻</label>
+              <input id="ag-hco3" type="text" inputmode="decimal" class="field-input" value="24">
+              <p class="field-hint">mEq/L</p>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-header">
+              <label for="ag-alb" class="field-label">Albúmina sérica (opcional)</label>
+              <span class="field-ref">Normal ≈ 4,0 g/dL</span>
+            </div>
+            <div class="input-unit-row">
+              <input id="ag-alb" type="text" inputmode="decimal" class="field-input" value="4.0" placeholder="Ej: 4,0">
+              <label for="ag-alb-unit" class="sr-only">Unidad de albúmina</label>
+              <select id="ag-alb-unit" class="field-unit-select">
+                <option value="g_dl" selected>g/dL</option>
+                <option value="g_l">g/L</option>
+              </select>
+            </div>
+          </div>
+          <p id="ag-error" class="field-message" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="result-primary">
+          <div id="ag-main-label" class="result-label">Anion Gap corregido (Figge)</div>
+          <div class="result-value-row">
+            <span id="ag-value" class="result-value">12,0</span>
+            <span class="result-unit">mEq/L</span>
+          </div>
+          <div class="result-ref">Rango habitual: 8–12 mEq/L</div>
+          <span id="ag-badge" class="status-badge status-badge--ok"></span>
+          <p id="ag-desc" class="field-hint" style="margin-top:0.65rem;"></p>
+        </div>
+
+        <div class="oph-metrics-grid" style="margin-top:1rem;">
+          <div class="oph-metric">
+            <span class="oph-metric__label">AG sin corregir</span>
+            <span id="ag-raw" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">Na⁺ − (Cl⁻ + HCO₃⁻)</span>
+          </div>
+          <div class="oph-metric">
+            <span class="oph-metric__label">AG corregido (Figge)</span>
+            <span id="ag-corr" class="oph-metric__val">—</span>
+            <span class="oph-metric__hint">+2.5 × (4 − Alb)</span>
+          </div>
+        </div>
+
+        <div id="ag-delta-wrap" class="oph-metric" style="margin-top:0.85rem;" hidden>
+          <span class="oph-metric__label">Análisis Delta-Delta (ΔAG / ΔHCO₃⁻)</span>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-top:0.25rem;">
+            <span class="oph-metric__val">Relación: <span id="ag-delta-ratio">—</span></span>
+            <span class="oph-metric__hint">HCO₃⁻ previo est.: <strong id="ag-delta-prev">—</strong></span>
+          </div>
+          <span id="ag-delta-badge" class="status-badge" style="margin-top:0.45rem;align-self:flex-start;"></span>
+        </div>
+
+        <div class="formula-box" style="margin-top:1rem;">
+          <div class="formula-box__label">Fórmula aplicada</div>
+          <code id="ag-formula-live" class="formula-box__code"></code>
+        </div>
+
+        <div class="ped-actions-row">
+          <button type="button" id="ag-copy" class="btn btn--secondary" data-copy-label>Copiar resultado</button>
+        </div>
+      </div>
+    </section>
+  
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      
+        <h2>Fórmulas utilizadas</h2>
+        <p><code>AG = Na⁺ − (Cl⁻ + HCO₃⁻)</code> (referencia habitual: 8–12 mEq/L).</p>
+        <p><strong>Corrección por albúmina (Figge):</strong> <code>AG corregido = AG + 2,5 × (4,0 − Albúmina [g/dL])</code>. Cada 1 g/dL que desciende la albúmina reduce el AG medido en ~2,5 mEq/L y puede enmascarar una acidosis láctica o cetoacidosis.</p>
+        <p><strong>Relación Delta-Delta:</strong> <code>ΔAG / ΔHCO₃⁻ = (AGcorr − 12) / (24 − HCO₃⁻)</code>.</p>
+      
+      <aside class="disclaimer">
+        <strong>Aviso educativo:</strong> Herramienta educativa. Interpretar siempre junto con gasometría arterial/venosa (pH, pCO₂), lactato y contexto clínico.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Espacio publicitario">
+      <!--
+      <span class="ad-slot__label">Publicidad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/#medio-interno" class="btn btn--secondary">← Volver a Medio Interno</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Calculadoras educativas de oftalmología, pediatría, medio interno y clínica médica. No reemplazan el criterio profesional.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Especialidades">
+          <a href="/#oftalmologia">Oftalmología</a>
+          <a href="/#pediatria">Pediatría</a>
+          <a href="/#medio-interno">Medio Interno</a>
+          <a href="/#clinica">Clínica Médica</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Información legal y contacto">
+          <a href="/acerca-de">Acerca de</a>
+          <a href="/aviso-medico">Aviso Médico</a>
+          <a href="/privacidad">Privacidad</a>
+          <a href="/contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/medio-interno.js" defer></script>
+</body>
+</html>

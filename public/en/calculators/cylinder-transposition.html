@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cylinder Transposition &amp; Spherical Equivalent Calculator | CalcFisio</title>
+  <meta name="description" content="Transpose glasses prescriptions between plus and minus cylinder step by step, calculate spherical equivalent, and inspect the optical cross diagram.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://calcfisio.com/en/calculators/cylinder-transposition">
+  <link rel="alternate" hreflang="es" href="https://calcfisio.com/calculadoras/transposicion-cilindros">
+  <link rel="alternate" hreflang="en" href="https://calcfisio.com/en/calculators/cylinder-transposition">
+  <link rel="alternate" hreflang="x-default" href="https://calcfisio.com/calculadoras/transposicion-cilindros">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="CalcFisio">
+  <meta property="og:title" content="Cylinder Transposition &amp; Spherical Equivalent Calculator | CalcFisio">
+  <meta property="og:description" content="Transpose glasses prescriptions between plus and minus cylinder step by step, calculate spherical equivalent, and inspect the optical cross diagram.">
+  <meta property="og:url" content="https://calcfisio.com/en/calculators/cylinder-transposition">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('calcfisio-theme');
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- GOOGLE ADSENSE (futuro): reemplazá ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor y descomentá -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Cylinder Transposition & Spherical Equivalent",
+    "url": "https://calcfisio.com/en/calculators/cylinder-transposition",
+    "inLanguage": "en",
+    "about": {
+      "@type": "MedicalSpecialty",
+      "name": "Ophthalmology"
+    },
+    "audience": {
+      "@type": "EducationalAudience",
+      "educationalRole": "student"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CalcFisio",
+      "url": "https://calcfisio.com/en/"
+    }
+  }
+  </script>
+</head>
+<body data-calc-id="cylinder-transposition">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="/en/" class="brand" aria-label="CalcFisio">
+        <img src="/assets/favicon.svg" alt="" class="brand__mark" width="30" height="30">
+        <span>CalcFisio</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Categories">
+          <ul class="nav-links">
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/#ophthalmology" aria-current="page">Ophthalmology</a></li>
+            <li><a href="/en/#pediatrics">Pediatrics</a></li>
+            <li><a href="/en/#internal-milieu">Internal Milieu</a></li>
+            <li><a href="/en/#internal-medicine">Internal Medicine</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a href="/calculadoras/transposicion-cilindros.html" class="lang-switch__item" hreflang="es" lang="es" title="Ver en español">ES</a>
+          <span class="lang-switch__item is-active" aria-current="true">EN</span>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <a href="/en/#ophthalmology">Ophthalmology</a>
+      <span class="breadcrumb__sep" aria-hidden="true">›</span>
+      <span aria-current="page">Cylinder transposition</span>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Cylinder Transposition &amp; Spherical Equivalent</h1>
+      <p class="page-header__lead">Convert seamlessly between minus (−) and plus (+) cylinder notation, compute spherical equivalent, classify astigmatism, and view the optical cross.</p>
+    </header>
+
+    <section class="calc-layout" aria-label="Cylinder transposition calculator">
+      <div class="panel">
+        <h2 class="panel__title">Input prescription</h2>
+        <p class="panel__subtitle">Enter sphere, cylinder (with sign), and axis (1°–180°).</p>
+        <div class="calc-form">
+          <div class="oph-three-col">
+            <div class="field-group">
+              <label for="ct-sph" class="field-label">Sphere (D)</label>
+              <input id="ct-sph" type="text" inputmode="decimal" class="field-input" value="-2.00">
+            </div>
+            <div class="field-group">
+              <label for="ct-cyl" class="field-label">Cylinder (D)</label>
+              <input id="ct-cyl" type="text" inputmode="decimal" class="field-input" value="-1.50">
+            </div>
+            <div class="field-group">
+              <label for="ct-axis" class="field-label">Axis (°)</label>
+              <input id="ct-axis" type="text" inputmode="numeric" class="field-input" value="180">
+            </div>
+          </div>
+          <p id="ct-error" class="field-message field-message--error" role="alert" hidden></p>
+          <div class="presets">
+            <span class="presets__label">Examples:</span>
+            <button type="button" class="preset-btn" data-ct-preset="-2.00,-1.50,180">−2.00 −1.50 × 180</button>
+            <button type="button" class="preset-btn" data-ct-preset="-3.50,1.50,90">−3.50 +1.50 × 90</button>
+            <button type="button" class="preset-btn" data-ct-preset="1.25,-2.50,85">+1.25 −2.50 × 85</button>
+            <button type="button" class="preset-btn" data-ct-preset="-1.00,0,180">Spherical</button>
+          </div>
+          <div class="form-actions">
+            <button type="button" id="ct-swap" class="btn btn--secondary btn--sm">⇄ Swap input / transposed</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" aria-live="polite">
+        <div class="results-stack">
+          <div class="result-card result-card--primary">
+            <div class="result-card__head"><span class="result-card__label">Transposed prescription</span></div>
+            <div id="ct-out-rx" class="oph-rx-display">—</div>
+          </div>
+
+          <div class="oph-metrics-grid oph-metrics-grid--3">
+            <div class="oph-metric"><span class="oph-metric__label">Spherical equivalent</span><span id="ct-out-se" class="oph-metric__val">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Orientation</span><span id="ct-out-orient" class="oph-metric__val" style="font-size:0.88rem;">—</span></div>
+            <div class="oph-metric"><span class="oph-metric__label">Classification</span><span id="ct-out-class" class="oph-metric__val" style="font-size:0.84rem;">—</span></div>
+          </div>
+
+          <div class="formula-box">
+            <div class="formula-box__title">Step-by-step</div>
+            <ol id="ct-steps" class="oph-steps-compact"></ol>
+          </div>
+
+          <div class="oph-svg-stage oph-svg-stage--compact" id="ct-svg-wrap"></div>
+
+          <div class="action-row">
+            <button type="button" id="copy-result" class="btn btn--primary"><span data-copy-label>Copy prescription</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADSENSE: Bloque in-article (opcional) -->
+    <div class="ad-slot ad-slot--in-article" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block; text-align:center;"
+        data-ad-layout="in-article"
+        data-ad-format="fluid"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <article class="didactic-section">
+      <section>
+        <h2>3-step transposition rule & spherical equivalent</h2>
+        <p>Minus-cylinder and plus-cylinder formats represent the exact same spherocylindrical lens written from opposite principal meridians.</p>
+        <ul class="oph-steps-compact">
+          <li><strong>New sphere:</strong> algebraic sum <code>Sphere + Cylinder</code>.</li>
+          <li><strong>New cylinder:</strong> same power with inverted sign (<code>−Cylinder</code>).</li>
+          <li><strong>New axis:</strong> rotate 90° (add 90° if ≤ 90°, subtract 90° if &gt; 90°).</li>
+          <li><strong>Spherical equivalent (SE):</strong> <code>Sphere + Cylinder / 2</code>, placing the circle of least confusion on the retina.</li>
+        </ul>
+      </section>
+      <aside class="disclaimer">
+        <strong>Educational disclaimer:</strong> Educational tool for optometry and ophthalmology learners. Always verify final prescriptions before dispensing lenses.
+      </aside>
+    </article>
+
+    <!-- ADSENSE: Banner inferior (opcional) -->
+    <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement">
+      <!--
+      <span class="ad-slot__label">Ad</span>
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+        data-ad-slot="YYYYYYYYYY"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <div class="back-catalog">
+      <a href="/en/#ophthalmology" class="btn btn--secondary">← Back to Ophthalmology catalog</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand">CalcFisio</div>
+        <p class="site-footer__note">
+          Educational physiology and ophthalmology calculators. They do not replace clinical judgment or a licensed eye exam.
+        </p>
+      </div>
+      <div class="site-footer__right">
+        <nav class="site-footer__links" aria-label="Specialties">
+          <a href="/en/#ophthalmology">Ophthalmology</a>
+          <a href="/en/#pediatrics">Pediatrics</a>
+          <a href="/en/#internal-milieu">Internal Milieu</a>
+          <a href="/en/#internal-medicine">Internal Medicine</a>
+        </nav>
+        <nav class="site-footer__links site-footer__legal" aria-label="Legal and contact">
+          <a href="/en/about">About</a>
+          <a href="/en/medical-disclaimer">Medical Disclaimer</a>
+          <a href="/en/privacy">Privacy Policy</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/calc-utils.js" defer></script>
+  <script src="/assets/js/ophthalmology-optics.js" defer></script>
+</body>
+</html>
